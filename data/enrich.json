@@ -46,17 +46,7 @@
  "25178": {
   "director": "Alexandre Arcady",
   "synopsis": "Fausse Note est un film franco-belge réalisé par Alexandre Arcady et sorti en 2026. Il met en scène Kad Merad, Benoît Poelvoorde et Caterina Murino. Le scénario est adapté du texte original de Didier Caron.",
-  "at": 1795337063615,
-  "jpAt": 1795337884574,
-  "synopsisFull": "Lors de son ultime concert à Paris, un chef d’orchestre de renom est confronté à un admirateur insistant. Sous ses apparences de « Monsieur tout le monde », le « Fan » s’infiltre dans l’Opéra, perturbe la soirée et force un face à face inattendu avec le chef d’orchestre. Surgit alors un passé commun enfoui, où la musique devient le révélateur d’une vérité bouleversante. Une nuit de tension et de vérité où la mémoire, la culpabilité et la justice s’affrontent en sourdine.",
-  "genre": "Drame",
-  "country": "France",
-  "duration": "1h30",
-  "cast": [
-   "Kad Merad",
-   "Benoît Poelvoorde",
-   "Caterina Murino"
-  ]
+  "at": 1795944060189
  },
  "25223": {
   "genre": "Et téléfilm d'action",
@@ -78,19 +68,19 @@
   "original": "Dune: Part Three"
  },
  "25290": {
+  "genre": "Comédie noire",
   "duration": "1h57",
   "minutes": 117,
-  "at": 1795337326185,
-  "jpAt": 1795337892429,
-  "synopsisFull": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…",
-  "genre": "Thriller",
-  "country": "Grande-Bretagne",
   "director": "Martin McDonagh",
   "cast": [
    "Sam Rockwell",
    "John Malkovich",
-   "Steve Buscemi"
-  ]
+   "Steve Buscemi",
+   "Parker Posey"
+  ],
+  "country": "Royaume-Uni, États-Unis",
+  "synopsis": "Wild Horse Nine est un film américano-britanniquo-chilien réalisé par Martin McDonagh et sorti en 2026. Il met en scène John Malkovich, Sam Rockwell, Steve Buscemi, Parker Posey et Tom Waits.",
+  "at": 1795944302832
  },
  "25291": {
   "genre": "Comédie",
@@ -274,9 +264,7 @@
   ],
   "country": "États-Unis",
   "synopsis": "Paper Tiger est un film américain réalisé par James Gray et sorti en 2026.",
-  "at": 1795250943534,
-  "jpAt": 1795251445103,
-  "synopsisFull": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+  "at": 1795944545757
  },
  "25437": {
   "at": 1792827086040,
@@ -409,9 +397,7 @@
   ],
   "country": "Pologne, Grèce",
   "synopsis": "Hot Spot est un film multinational réalisé par Agnieszka Smoczyńska et sorti en 2026. Il met en scène Andrzej Konopka, Noomi Rapace et Reika Kirishima dans les rôles principaux.",
-  "at": 1795337528640,
-  "jpAt": 1795337897699,
-  "synopsisFull": "Dans une société gouvernée par une IA sensible, un détective privé enquêtant sur un meurtre tombe sur un groupe rebelle capable d'ébranler le chef numérique."
+  "at": 1795944664839
  },
  "25526": {
   "genre": "Ou téléfilm de casse",
@@ -538,7 +524,13 @@
  "25556": {
   "director": "Cédric Kahn",
   "country": "France",
-  "at": 1795858104527
+  "at": 1795858104527,
+  "duration": "1h44",
+  "cast": [
+   "Zoé Monpart",
+   "Malou Khebizi",
+   "Kenji Peyran"
+  ]
  },
  "25557": {
   "genre": "Comédie",
@@ -661,10 +653,7 @@
   ],
   "country": "États-Unis",
   "synopsis": "Animals est un film américain réalisé par Ben Affleck et sorti en 2026. Il est diffusé sur Netflix.",
-  "at": 1795337107266,
-  "jpAt": 1795337885609,
-  "synopsisFull": "Quand leur fils est enlevé, un candidat à la mairie de Los Angeles et sa femme s'efforcent de réunir l'argent de la rançon et font des choix qui pourraient bouleverser leur vie.",
-  "director": "Ben Affleck"
+  "at": 1795944121909
  },
  "25598": {
   "genre": "Comédie",
@@ -718,11 +707,8 @@
    "Max Minghella",
    "Eddie Marsan"
   ],
-  "country": "États-Unis, Royaume-Uni",
-  "synopsis": "Clayface ou Gueule d'argile au Québec est un film de super-héros horrifique américain réalisé par James Watkins, écrit par Mike Flanagan et Hossein Amini et sorti en 2026.",
-  "at": 1795337226154,
-  "jpAt": 1795337889020,
-  "synopsisFull": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence… mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance."
+  "country": "Royaume-Uni, États-Unis",
+  "at": 1795944203256
  },
  "25609": {
   "at": 1792750659261,
@@ -743,7 +729,12 @@
   "director": "Robert Guédiguian",
   "country": "France",
   "synopsis": "Une femme aujourd'hui est une comédie dramatique franco-italienne réalisée par Robert Guédiguian et sortie en 2026.",
-  "at": 1795858022532
+  "at": 1795858022532,
+  "cast": [
+   "Marilou Aussilloux",
+   "Ariane Ascaride",
+   "Jean-Pierre Darroussin"
+  ]
  },
  "25612": {
   "genre": "Documentaire",
@@ -834,11 +825,7 @@
   ],
   "country": "France, Belgique",
   "synopsis": "Sanguine est un film franco-belge réalisé par Marion Le Corroller et sorti en 2026.",
-  "at": 1795250770440,
-  "jpAt": 1795251435718,
-  "synopsisFull": "Margot débute son internat aux urgences, où elle peine à s’adapter. Très vite, elle fait face à des patients de son âge aux symptômes inexpliqués. La récurrence de ces cas exceptionnels l’interroge, d’autant qu’elle observe, sur son propre corps, des manifestations de plus en plus inquiétantes…",
-  "director": "Marion Le Corroller",
-  "duration": "1h43"
+  "at": 1795944243084
  },
  "25631": {
   "at": 1792910697923,
@@ -1082,11 +1069,7 @@
    "Clara Pacini"
   ],
   "country": "France",
-  "synopsis": "Un peu avant minuit est un film dramatique français réalisé par Nicolas Pariser et sorti en 2026.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/One_Minute_to_Midnight.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1795165870712,
-  "jpAt": 1795166238911,
-  "duration": "1h50"
+  "at": 1795944625256
  },
  "25661": {
   "genre": "Comédie dramatique",
@@ -1157,21 +1140,6 @@
   "jpAt": 1794214098687,
   "synopsisFull": "Dans l’Inde antique, le destin du jeune prince Rama bascule lorsqu’il est contraint à l’exil, peu après son mariage avec la princesse Sita. Arrachés à leur royaume, les deux époux entament un périple légendaire qui les conduira à affronter les épreuves du destin et la menace du redoutable Ravana, puissant roi des démons. Marquée par l’amour, le devoir, la trahison et les rivalités divines, leur histoire donnera naissance à l’une des plus grandes épopées de tous les temps.",
   "duration": "3h15"
- },
- "25673": {
-  "genre": "Comédie noire",
-  "duration": "1h34",
-  "minutes": 94,
-  "director": "Cathy Yan",
-  "cast": [
-   "Natalie Portman",
-   "Jenna Ortega",
-   "Da’Vine Joy Randolph",
-   "Sterling K. Brown"
-  ],
-  "country": "États-Unis",
-  "synopsis": "The Gallerist est un film américain réalisé par Cathy Yan et sorti 2026. Il s'agit d'une comédie noire avec Natalie Portman, Jenna Ortega, Sterling K. Brown, Zach Galifianakis, Da'Vine Joy Randolph et Catherine Zeta-Jones dans les rôles principaux.",
-  "at": 1795520408026
  },
  "25674": {
   "at": 1794214104269,
@@ -1289,8 +1257,7 @@
   "minutes": 84,
   "country": "Italie",
   "original": "Carlo Acutis. Il giovane santo",
-  "at": 1795337346252,
-  "director": "Luca Salmaso"
+  "at": 1795944305028
  },
  "25709": {
   "at": 1795337166416,
@@ -1340,13 +1307,13 @@
   "country": "Etats-Unis"
  },
  "25718": {
+  "genre": "Documentaire",
   "duration": "1h54",
   "minutes": 114,
-  "at": 1795337486141,
-  "jpAt": 1795337896561,
-  "genre": "Documentaire",
-  "country": "Allemagne",
-  "original": "From Inside Out"
+  "director": "Wim Wenders",
+  "country": "Allemagne, France",
+  "original": "From Inside Out – Die Architektur von Peter Zumthor",
+  "at": 1795944971665
  },
  "25719": {
   "at": 1795337893468,
@@ -1392,5 +1359,79 @@
   "synopsis": "The Nightingale is a 1981 film directed by Christine Edzard and produced by Richard B. Goodwin at Sands Films Studios in London. The film features Richard Goolden, Mandy Carlin and John Dalby.",
   "poster": "https://upload.wikimedia.org/wikipedia/en/a/aa/Poster_for_Nightingale_Film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "at": 1795427648880
+ },
+ "25730": {
+  "duration": "1h45",
+  "minutes": 105,
+  "director": "Maxence Voiseux",
+  "country": "France, Suisse",
+  "at": 1795944485933
+ },
+ "25731": {
+  "genre": "Et téléfilm de guerre",
+  "duration": "2h00",
+  "minutes": 120,
+  "director": "Lukas Dhont",
+  "cast": [
+   "Valentin Campagne",
+   "Emmanuel Macchia",
+   "Willem De Schryver",
+   "Mathieu Carpentier"
+  ],
+  "country": "Belgique, France",
+  "original": "Coward",
+  "synopsis": "Les Braves est un drame de guerre franco-néerlando-belge réalisé par Lukas Dhont et sorti en 2026.",
+  "at": 1795944483719
+ },
+ "25732": {
+  "genre": "Drame",
+  "duration": "1h47",
+  "minutes": 107,
+  "director": "Bérenger Thouin",
+  "cast": [
+   "Souheila Yacoub",
+   "Vassili Schneider"
+  ],
+  "country": "France, Italie",
+  "synopsis": "L'Âge d'or est un film franco-italien réalisé par Bérenger Thouin et sorti en 2026.",
+  "at": 1795944425953
+ },
+ "25733": {
+  "genre": "Cinéma indépendant",
+  "country": "États-Unis",
+  "synopsis": "Infirmary is a 2026 American independent found-footage psychological horror film directed by Nicholas Pineda in his film directorial debut, and co-written by Pineda and Katy Krauland.",
+  "at": 1795944423921,
+  "director": "Nicholas Pineda",
+  "duration": "1h27",
+  "cast": [
+   "Paul Syre",
+   "Mark Anthony Williams",
+   "Danielle Kennedy"
+  ]
+ },
+ "25734": {
+  "at": 1795946162833,
+  "director": "Khalil Cherti",
+  "duration": "1h35",
+  "cast": [
+   "Nina Meurisse",
+   "Sofian Khammes",
+   "Maria de Medeiros"
+  ]
+ },
+ "25735": {
+  "at": 1795946162830,
+  "director": "Pascal Plisson",
+  "duration": "1h28"
+ },
+ "25736": {
+  "genre": "Documentaire",
+  "synopsis": "George Michael: The Faith Tour is a 2026 British concert film featuring English singer-songwriter George Michael, directed by Andy Morahan and David Austin. It documents the Paris shows during the European leg of the Faith Tour (1988–1989), Michael's first headlining solo concert tour.",
+  "at": 1795944366172,
+  "director": "Andy Morahan,David Austin",
+  "duration": "1h54",
+  "cast": [
+   "George Michael"
+  ]
  }
 }
