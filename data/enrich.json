@@ -65,7 +65,8 @@
   "director": "Denis Villeneuve",
   "genre": "Science Fiction",
   "country": "Etats-Unis",
-  "original": "Dune: Part Three"
+  "original": "Dune: Part Three",
+  "duration": "2h30"
  },
  "25290": {
   "genre": "Comédie noire",
@@ -113,8 +114,7 @@
   ],
   "country": "France, Italie",
   "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et dont la sortie est prévue en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
-  "at": 1795427167562,
-  "duration": "2h12"
+  "at": 1796035085370
  },
  "25301": {
   "at": 1792827082367,
@@ -182,6 +182,8 @@
  },
  "25377": {
   "genre": "Thriller psychologique",
+  "duration": "2h29",
+  "minutes": 149,
   "director": "Guillaume Canet",
   "cast": [
    "Marion Cotillard",
@@ -190,8 +192,7 @@
   ],
   "country": "France",
   "synopsis": "Karma est un film français réalisé par Guillaume Canet et sorti en 2026.",
-  "at": 1795426984436,
-  "duration": "2h20"
+  "at": 1796034786387
  },
  "25390": {
   "at": 1792750650557,
@@ -439,16 +440,7 @@
   "genre": "Drame",
   "director": "Carlos Reygadas",
   "synopsis": "Heil Jupiter! is a 2026 drama film written and directed by Carlos Reygadas. A co-production of Mexico, Poland, Norway, Portugal, Sweden, Switzerland, and the United States, it stars newcomers Neli de la Rosa, Alexis Sánchez Alonso, Flor de León, Alexis Said Villa de León, Morgan Krantz, and Mónica Calle.",
-  "at": 1795250824047,
-  "jpAt": 1795251438909,
-  "synopsisFull": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
-  "country": "France",
-  "duration": "1h27",
-  "cast": [
-   "Denis Ménochet",
-   "André Dussollier",
-   "Reda Kateb"
-  ]
+  "at": 1796034910614
  },
  "25551": {
   "cast": [
@@ -805,6 +797,8 @@
  },
  "25629": {
   "genre": "Et téléfilm d'action",
+  "duration": "1h38",
+  "minutes": 98,
   "cast": [
    "Liam Neeson",
    "Marisa Tomei",
@@ -813,7 +807,7 @@
   ],
   "country": "États-Unis, Australie",
   "synopsis": "The Mongoose est un film américano-australien réalisé par Mark Vanselow et sorti en 2026. Il met en scène Liam Neeson, Marisa Tomei, Ving Rhames, Marcus Thomas, Maurice Marvel Meredith et Michael Chiklis.",
-  "at": 1795427044792
+  "at": 1796034849687
  },
  "25630": {
   "genre": "Ou téléfilm d'horreur",
@@ -940,16 +934,7 @@
   "director": "Philippe de Chauveron",
   "country": "France",
   "synopsis": "Un bon patron est une comédie française réalisée par Philippe de Chauveron sortie en 2026. Il s'agit d'un remake du film espagnol El buen patrón de Fernando León de Aranoa sorti en 2021.",
-  "at": 1795337288330,
-  "jpAt": 1795337891293,
-  "synopsisFull": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?",
-  "genre": "Comédie",
-  "duration": "1h27",
-  "cast": [
-   "Didier Bourdon",
-   "Catherine Frot",
-   "Jean-François Cayrey"
-  ]
+  "at": 1796034846994
  },
  "25649": {
   "director": "Albert Dupontel",
@@ -1037,14 +1022,7 @@
   ]
  },
  "25658": {
-  "at": 1795427083005,
-  "director": "Mounia Meddour",
-  "duration": "1h26",
-  "cast": [
-   "Lilya Adad",
-   "Camille Razat",
-   "Elsa Zylberstein"
-  ]
+  "at": 1796034949359
  },
  "25659": {
   "genre": "Drame",
@@ -1107,10 +1085,7 @@
   ],
   "country": "États-Unis",
   "synopsis": "Madden est un film américain réalisé par David O. Russell et sorti en 2026. Il s'agit d'un film biographique sur John Madden. Le film s'intéresse à sa carrière à succès en tant qu'entraîneur de football américain ainsi qu'à sa participation au développement du jeu vidéo Madden NFL.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f3/Madden_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1795337406161,
-  "jpAt": 1795337894503,
-  "synopsisFull": "Inspiré de la vie d'une icône américaine adorée de tous, Madden retrace le parcours incroyable de John Madden aux côtés de son meilleur ami et visionnaire Al Davis – d'un partenariat couronné par une victoire au Super Bowl avec les Raiders, à sa consécration en tant que voix la plus emblématique du football américain, jusqu'à la création du jeu vidéo mondialement célèbre Madden NFL."
+  "at": 1796034961409
  },
  "25666": {
   "genre": "Et téléfilm d'action",
@@ -1237,9 +1212,8 @@
    "Benjamin Voisin"
   ],
   "country": "France",
-  "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et dont la sortie est prévue en 2026.",
-  "at": 1795427105678,
-  "duration": "1h37"
+  "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et sorti en 2026.",
+  "at": 1796035022523
  },
  "25706": {
   "at": 1794731595334,
@@ -1257,16 +1231,11 @@
   "minutes": 84,
   "country": "Italie",
   "original": "Carlo Acutis. Il giovane santo",
-  "at": 1795944305028
+  "at": 1795944305028,
+  "director": "Luca Salmaso"
  },
  "25709": {
-  "at": 1795337166416,
-  "jpAt": 1795337886762,
-  "synopsisFull": "Algérie, juin 1955.\nKhadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger.\nSuite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête.",
-  "genre": "Animation",
-  "country": "France",
-  "director": "Antoine Colomb",
-  "duration": "1h24"
+  "at": 1796034727272
  },
  "25712": {
   "director": "Luc Picard",
@@ -1278,12 +1247,20 @@
   ],
   "country": "Canada",
   "synopsis": "Rédemptions est un film québécois écrit et réalisé par Luc Picard, sorti en 2026.",
-  "at": 1795427285781,
-  "duration": "1h54"
+  "at": 1796035209105
  },
  "25713": {
-  "poster": "https://upload.wikimedia.org/wikipedia/en/c/cc/Roma_Elastica_%282026%29_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1795427403980
+  "genre": "Comédie dramatique",
+  "director": "Bertrand Mandico",
+  "cast": [
+   "Marion Cotillard",
+   "Noémie Merlant",
+   "Ornella Muti",
+   "Maurizio Lombardi"
+  ],
+  "country": "France, Italie",
+  "synopsis": "Roma elastica est une comédie dramatique franco-italienne écrite et réalisée par Bertrand Mandico et sortie en 2026. Le film est présenté en avant-première mondiale au festival de Cannes 2026.",
+  "at": 1796035272171
  },
  "25714": {
   "at": 1794818418388,
@@ -1291,7 +1268,7 @@
  },
  "25715": {
   "director": "Louis-Julien Petit",
-  "at": 1795427407593
+  "at": 1796035323607
  },
  "25716": {
   "at": 1794818420671,
@@ -1357,8 +1334,7 @@
   "director": "Christine Edzard",
   "country": "Royaume-Uni",
   "synopsis": "The Nightingale is a 1981 film directed by Christine Edzard and produced by Richard B. Goodwin at Sands Films Studios in London. The film features Richard Goolden, Mandy Carlin and John Dalby.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/a/aa/Poster_for_Nightingale_Film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1795427648880
+  "at": 1796035509098
  },
  "25730": {
   "duration": "1h45",
