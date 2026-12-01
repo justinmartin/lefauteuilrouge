@@ -43,11 +43,6 @@
   "genre": "Animation",
   "country": "France"
  },
- "25178": {
-  "director": "Alexandre Arcady",
-  "synopsis": "Fausse Note est un film franco-belge réalisé par Alexandre Arcady et sorti en 2026. Il met en scène Kad Merad, Benoît Poelvoorde et Caterina Murino. Le scénario est adapté du texte original de Didier Caron.",
-  "at": 1795944060189
- },
  "25223": {
   "genre": "Et téléfilm d'action",
   "director": "Yuen Woo-ping",
@@ -83,21 +78,6 @@
   "synopsis": "Wild Horse Nine est un film américano-britanniquo-chilien réalisé par Martin McDonagh et sorti en 2026. Il met en scène John Malkovich, Sam Rockwell, Steve Buscemi, Parker Posey et Tom Waits.",
   "at": 1795944302832
  },
- "25291": {
-  "genre": "Comédie",
-  "duration": "1h53",
-  "minutes": 113,
-  "director": "Marc Fitoussi",
-  "cast": [
-   "Isabelle Huppert",
-   "Sandrine Kiberlain",
-   "Anne Marivin",
-   "Diane Kruger"
-  ],
-  "country": "France, Belgique",
-  "synopsis": "Ni vue, ni connue est un film franco-belge réalisé par Marc Fitoussi et sorti en 2026.",
-  "at": 1795857851618
- },
  "25294": {
   "at": 1794214107609,
   "jpAt": 1794909334592,
@@ -114,7 +94,8 @@
   ],
   "country": "France, Italie",
   "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et dont la sortie est prévue en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
-  "at": 1796035085370
+  "at": 1796035085370,
+  "duration": "2h12"
  },
  "25301": {
   "at": 1792827082367,
@@ -122,35 +103,6 @@
   "genre": "Aventure - Action",
   "country": "Etats-Unis",
   "original": "Jumanji: Open World"
- },
- "25302": {
-  "genre": "Drame",
-  "director": "Fred Cavayé",
-  "cast": [
-   "Vincent Lindon",
-   "Tahar Rahim",
-   "Noémie Merlant",
-   "Camille Cottin"
-  ],
-  "country": "France",
-  "original": "Les Misérables",
-  "synopsis": "Les Misérables est un film français réalisé par Fred Cavayé et sorti en 2026. Il s'agit d'une adaptation du roman du même nom de Victor Hugo. Cette nouvelle version est davantage centrée sur Jean Valjean, incarné par Vincent Lindon.",
-  "at": 1792736281211,
-  "duration": "2h56"
- },
- "25310": {
-  "genre": "Comédie",
-  "director": "Élie Semoun",
-  "cast": [
-   "Charlie Garnier Naslin",
-   "Antoinette Rougier",
-   "Élie Semoun",
-   "Émilie Caen"
-  ],
-  "country": "France, Belgique",
-  "synopsis": "Ducobu et le Fantôme de Saint-Potache est une comédie française réalisée par Élie Semoun et sortie en 2026. Il s'agit du sixième film d'une saga inspirée de la série de bande dessinée belge L'Élève Ducobu de Godi et Zidrou.",
-  "at": 1795773922618,
-  "duration": "1h30"
  },
  "25336": {
   "at": 1792827075029,
@@ -166,48 +118,6 @@
   "genre": "Comédie",
   "country": "Etats-Unis"
  },
- "25337": {
-  "genre": "Drame",
-  "director": "Lászlo Nemes",
-  "cast": [
-   "Gilles Lellouche",
-   "Lars Eidinger",
-   "Marcin Czarnik",
-   "Christian Harting"
-  ],
-  "country": "France",
-  "synopsis": "Moulin est un film français réalisé par László Nemes sorti en 2026. Il s'agit d'un film biographique sur Jean Moulin.",
-  "at": 1795520232268,
-  "duration": "2h14"
- },
- "25377": {
-  "genre": "Thriller psychologique",
-  "duration": "2h29",
-  "minutes": 149,
-  "director": "Guillaume Canet",
-  "cast": [
-   "Marion Cotillard",
-   "Mark Ruffalo",
-   "Leonardo Sbaraglia"
-  ],
-  "country": "France",
-  "synopsis": "Karma est un film français réalisé par Guillaume Canet et sorti en 2026.",
-  "at": 1796034786387
- },
- "25390": {
-  "at": 1792750650557,
-  "synopsisFull": "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence.",
-  "jpAt": 1792827054733,
-  "genre": "Drame",
-  "country": "France",
-  "director": "Andreï Zviaguintsev",
-  "duration": "2h20",
-  "cast": [
-   "Dmitri Mazourov",
-   "Iris Lebedeva",
-   "Boris Koudrine"
-  ]
- },
  "25392": {
   "genre": "LGBT",
   "duration": "2h35",
@@ -220,10 +130,7 @@
    "Milo Quifes"
   ],
   "country": "Espagne, France",
-  "synopsis": "La bola negra est un film dramatique espagnol réalisé par Los Javis, sorti en 2026.",
-  "at": 1795337647888,
-  "jpAt": 1795337898839,
-  "synopsisFull": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
+  "at": 1796148324997
  },
  "25410": {
   "at": 1792750689018,
@@ -232,26 +139,6 @@
   "genre": "Animation",
   "country": "Etats-Unis",
   "original": "Ice Age: Boiling Point"
- },
- "25431": {
-  "duration": "1h26",
-  "minutes": 86,
-  "at": 1795857949480
- },
- "25432": {
-  "at": 1792750649490,
-  "synopsisFull": "Au large de la côte californienne, Jay Gardiner part à la recherche de la dépouille de son père récemment disparu. Alors qu’il sonde les fonds marins, le jeune plongeur se retrouve soudainement avalé par un énorme cachalot. Piégé dans l’estomac de l’animal, il ne lui reste plus qu’une heure d'oxygène. Tandis que le compte à rebours est lancé, Jay prend conscience que les leçons de vie durement transmises par son père pourraient bien être la clé de sa survie…",
-  "jpAt": 1795251433570,
-  "genre": "Aventure - Action",
-  "country": "Etats-Unis",
-  "original": "Whalefall",
-  "director": "Brian Duffield",
-  "duration": "1h46",
-  "cast": [
-   "Austin Abrams",
-   "Josh Brolin",
-   "Elisabeth Shue"
-  ]
  },
  "25434": {
   "genre": "Policier dramatique",
@@ -289,38 +176,6 @@
   "synopsis": "I Play Rocky est un film américain réalisé par Peter Farrelly, sorti en 2026.",
   "at": 1795858390223
  },
- "25457": {
-  "genre": "Thriller",
-  "duration": "2h37",
-  "minutes": 157,
-  "director": "Na Hong-jin",
-  "cast": [
-   "Hwang Jeong-min",
-   "Jo In-sung",
-   "Jung Ho-yeon",
-   "Michael Fassbender"
-  ],
-  "country": "Corée du Sud",
-  "original": "호프",
-  "synopsis": "Hope est un film sud-coréen réalisé par Na Hong-jin et sorti en 2026.",
-  "at": 1792739687272,
-  "synopsisFull": "Alors que les secours sont mobilisés ailleurs et que toute communication est interrompue, les habitants de Hope doivent faire face seuls à une menace grandissante. Tandis que certains tentent de protéger le village, d’autres s’aventurent dans la montagne… mais deviennent à leur tour des proies. L’ignorance et la peur déclenchent une spirale incontrôlable aux conséquences dévastatrices."
- },
- "25460": {
-  "at": 1792750648318,
-  "synopsisFull": "Le film nous plonge dans l’univers de plus en plus sombre d’une jeune fille, Bela, qui développe une relation avec une entité malveillante qui vit dans sa maison et ressemble de façon troublante à sa propre mère.",
-  "jpAt": 1792827052776,
-  "genre": "Horreur",
-  "country": "Etats-Unis",
-  "original": "Other Mommy",
-  "director": "Rob Savage",
-  "duration": "1h34",
-  "cast": [
-   "Jessica Chastain",
-   "Jay Duplass",
-   "Arabella Olivia Clark"
-  ]
- },
  "25469": {
   "at": 1792750685873,
   "synopsisFull": "Le Royaume d’Orïsha nous plonge dans le monde épique et fantastique d'Orïsha, une jeune femme qui se lance dans une quête pour rendre à son peuple la magie qui lui a été violemment arrachée. Avec son frère, elle s'allie à la fille et au fils du roi afin de lutter contre son règne brutal.",
@@ -330,19 +185,10 @@
   "original": "Children of Blood and Bone"
  },
  "25471": {
-  "genre": "Drame",
   "duration": "1h50",
   "minutes": 110,
-  "director": "Dani Sancho",
-  "cast": [
-   "Ousman Umar",
-   "Emma Vilarasau",
-   "Jordi Bosch",
-   "Edgar Moreno"
-  ],
-  "country": "Espagne, France",
   "original": "Viatge al país dels blancs",
-  "at": 1795520792051
+  "at": 1796148642605
  },
  "25481": {
   "at": 1792750687953,
@@ -382,10 +228,6 @@
   "genre": "Aventure - Action",
   "country": "France"
  },
- "25484": {
-  "synopsis": "La Maison de nos rêves est un film français réalisé par Claude Zidi Jr. et sorti en 2026.",
-  "at": 1795857849559
- },
  "25493": {
   "genre": "Cinéma de science-fiction",
   "duration": "1h41",
@@ -416,16 +258,6 @@
   "synopsis": "Comment braquer une banque est un film américain réalisé par David Leitch et sorti en 2026.",
   "at": 1794992766899
  },
- "25546": {
-  "at": 1792750653810,
-  "synopsisFull": "Jo et Raissa, deux meilleures amies depuis la primaire, qui, après avoir obtenu le baccalauréat, sont sur le point de se lancer dans des choix de parcours différents. Alors qu’elles fêtent leur dernière soirée ensemble, les deux jeunes filles tombent sur un portail mystérieux qui les transporte sur l’île fantastique de Nakali, peuplée de créatures magiques tout droit sorties des contes mythologiques Philippins de leur enfance. Ensemble les filles vont s’allier à certaines de ces créatures, tandis qu’elles devront en affronter d’autres. Avec l’aide de Raww un chien-garou aussi bien intentionné que malchanceux, ainsi que d’une clique de petits compagnons dotés de pouvoirs extraordinaires, les deux meilleures amies vont affronter la redoutable Manananggal, la créature la plus redoutée de toute l’île. Mais quand elles découvrent que pour retrouver le chemin de la maison, il leur faudra oublier tout ce qu’elles ont vécu ensemble, Jo et Raissa vont se lancer dans une course contre la montre pour trouver le moyen de quitter cette île, avant qu’elle ne dévore à jamais les souvenirs de leur amitié.",
-  "jpAt": 1792827056569,
-  "genre": "Animation",
-  "country": "Etats-Unis",
-  "original": "Forgotten Island",
-  "director": "Joel Crawford,Januel P. Mercado",
-  "duration": "1h48"
- },
  "25548": {
   "at": 1792750672443,
   "synopsisFull": "Adolescente impulsive et anticonformiste, Billie est tout le contraire d’Alice - sa mère - une femme prudente et réfléchie. Lorsque la jeune fille libère accidentellement des pouvoirs magiques qu’elle ignorait, elle se retrouve propulsée bien au-delà de son domicile, vers un royaume magique appelé Hexe où elle est accueillie par Madame Quill – une plume enchantée – et Elias Quire, un journal merveilleux. Au fil d’un périple riche en rebondissements, Billie découvre des mystères familiaux qui pourraient changer à jamais le monde magique des sorcières…",
@@ -440,7 +272,13 @@
   "genre": "Drame",
   "director": "Carlos Reygadas",
   "synopsis": "Heil Jupiter! is a 2026 drama film written and directed by Carlos Reygadas. A co-production of Mexico, Poland, Norway, Portugal, Sweden, Switzerland, and the United States, it stars newcomers Neli de la Rosa, Alexis Sánchez Alonso, Flor de León, Alexis Said Villa de León, Morgan Krantz, and Mónica Calle.",
-  "at": 1796034910614
+  "at": 1796034910614,
+  "duration": "1h27",
+  "cast": [
+   "Denis Ménochet",
+   "André Dussollier",
+   "Reda Kateb"
+  ]
  },
  "25551": {
   "cast": [
@@ -457,19 +295,6 @@
   "genre": "Drame",
   "director": "Lauriane Escaffre,Yvo Muller"
  },
- "25552": {
-  "genre": "Comédie",
-  "director": "Éric Judor",
-  "country": "France",
-  "synopsis": "Le Roi du Game est un film français réalisé par Éric Judor sorti en 2026.",
-  "at": 1795520170465,
-  "duration": "1h28",
-  "cast": [
-   "Eric Judor",
-   "Alexandra Lamy",
-   "Hafid F. Benamar"
-  ]
- },
  "25553": {
   "at": 1795602465324,
   "director": "Matthieu Rumani,Nicolas Slomka",
@@ -479,39 +304,6 @@
    "Alex Lutz",
    "Pascale Arbillot"
   ]
- },
- "25554": {
-  "genre": "Drame",
-  "duration": "2h14",
-  "minutes": 134,
-  "director": "Alexandre Castagnetti",
-  "cast": [
-   "Deva Cassel",
-   "Romain Duris",
-   "Julien de Saint Jean",
-   "Dorothée Gilbert"
-  ],
-  "country": "France",
-  "original": "Le Fantôme de L'Opéra",
-  "synopsis": "Le Fantôme de l'Opéra est un film français réalisé par Alexandre Castagnetti et sorti en 2026. Il s'agit d'une adaptation moderne du roman du même nom de Gaston Leroux.",
-  "at": 1793432169646,
-  "jpAt": 1793432582229,
-  "synopsisFull": "Dans le Paris d'aujourd'hui, Anastasia, jeune danseuse, intègre le prestigieux Opéra de Paris. Alors qu’elle répète l'Orpheus, un opéra maudit qui aurait été composé par le Fantôme de l'Opéra, elle tombe amoureuse d'un mystérieux pianiste. A l’approche de la première représentation, entre accidents inexpliqués et révélations troublantes, Anastasia se trouve plongée dans une histoire d'amour impossible, à la frontière du réel et du fantastique."
- },
- "25555": {
-  "genre": "Drame",
-  "duration": "1h52",
-  "minutes": 112,
-  "director": "Aaron Sorkin",
-  "cast": [
-   "Jeremy Strong",
-   "Jeremy Allen White",
-   "Mikey Madison",
-   "Bill Burr"
-  ],
-  "country": "États-Unis",
-  "synopsis": "The Social Reckoning est un film américain écrit et réalisé par Aaron Sorkin et sorti en 2026.",
-  "at": 1795773924741
  },
  "25556": {
   "director": "Cédric Kahn",
@@ -589,8 +381,7 @@
   ],
   "country": "États-Unis",
   "synopsis": "Mona ou Le début au Québec est un film américain réalisé par Jesse Eisenberg et sorti en 2026. Il met en scène Julianne Moore, dans le rôle d'une femme au foyer qui passe une audition pour une comédie musicale dirigée par un metteur en scène haut en couleur incarné par Paul Giamatti.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/The_Debut_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1795427467904
+  "at": 1796148429541
  },
  "25572": {
   "director": "Michaël R. Roskam",
@@ -617,136 +408,6 @@
   "country": "États-Unis",
   "synopsis": "Behemoth! est un film américain réalisé par Tony Gilroy et sorti en 2026. Il met en scène Pedro Pascal, Olivia Wilde, Eva Victor et Will Arnett.",
   "at": 1795858206613
- },
- "25593": {
-  "genre": "Ou téléfilm biographique",
-  "duration": "2h06",
-  "minutes": 126,
-  "director": "Jennifer Peedom",
-  "cast": [
-   "Tom Hiddleston",
-   "Willem Dafoe",
-   "Caitriona Balfe",
-   "Genden Phuntsok"
-  ],
-  "country": "États-Unis, Australie",
-  "original": "Tenzing",
-  "synopsis": "Tenzing : À la conquête de l'Everest (Tenzing) est un film australo-américain réalisé par Jennifer Peedom et sorti en 2026.",
-  "at": 1793607244361,
-  "jpAt": 1793607734798,
-  "synopsisFull": "Inspiré de faits réels, \"Tenzing : À la conquête de l’Everest\" raconte l’histoire méconnue du sherpa né au Tibet Tenzing Norgay, devenu aux côtés de l’alpiniste néo-zélandais Edmund Hillary, le premier homme à atteindre le sommet de l'Everest.\nEncouragé par sa femme Daw, Tenzing trouve en la secrétaire de l’expédition, Jill Henderson, une alliée. Ensemble, ils persuadent le Colonel John Hunt que Tenzing a toute sa place dans l’expédition britannique, plutôt que d’être à son service.\nLà où les alpinistes occidentaux voient en l’Everest une conquête, Tenzing vénère \"Chomolungma\" comme la déesse mère sacrée. L’ascension sera alors tout autant marquée par des tensions liées aux origines, aux classes et aux rivalités, que par les dangers de la montagne. Mais sur le toit du monde, ces notions d’empire, de rang et d’aspiration se dissipent pour unir les deux inconnus dans le respect et la confiance mutuels. Pour Tenzing, c’est aussi bien l’accomplissement d'un rêve que d’une vocation spirituelle."
- },
- "25596": {
-  "genre": "Thriller",
-  "cast": [
-   "Gillian Anderson",
-   "Kerry Washington",
-   "Steven Yeun"
-  ],
-  "country": "États-Unis",
-  "synopsis": "Animals est un film américain réalisé par Ben Affleck et sorti en 2026. Il est diffusé sur Netflix.",
-  "at": 1795944121909
- },
- "25598": {
-  "genre": "Comédie",
-  "duration": "1h20",
-  "minutes": 80,
-  "director": "Steve Cox, Matthew Walker",
-  "cast": [
-   "Justin Fletcher",
-   "John Sparkes",
-   "Kate Harbour"
-  ],
-  "country": "Royaume-Uni",
-  "original": "Shaun the Sheep: The Beast of Mossy Bottom",
-  "synopsis": "Shaun le mouton : La Bêêête d'Halloween ou Shaun le mouton : La Bêêête de la ferme au Québec est un film d'animation en volume britannique réalisé par Steve Cox et Matthew Walker.",
-  "at": 1792738005759,
-  "synopsisFull": "A Halloween, les habitants de la ferme de Mossy Bottom se réjouissent des festivités, jusqu’à ce que le Fermier maladroit saccage les citrouilles bien-aimées du troupeau. Lorsque Shaun se transforme en scientifique fou pour résoudre le problème, les choses dérapent : le Fermier disparaît et une bête sauvage rôde dans les bois."
- },
- "25599": {
-  "at": 1792750647243,
-  "synopsisFull": "Doraemon est un chat-robot bleu qui vient du futur. Il vit avec Nobita, un petit garçon maladroit, et ses parents. Grâce à ses gadgets secrets, Doraemon aide souvent Nobita à s’amuser ou à résoudre ses problèmes. Un été d’ennui, Doraemon propose à Nobita et leurs amis d’aller faire du camping sous la mer. En explorant les fonds marins, la bande découvre une épave et fait la rencontre des Thalassiens. C’est alors qu’une annonce très inquiétante survient : « Le Château sous-marin s’est réveillé ! ». Nobita et ses amis doivent se lancer dans une bataille qui décidera du sort de la Terre !",
-  "jpAt": 1792827049056,
-  "genre": "Animation",
-  "country": "Japon",
-  "original": "Doraemon: Nobita and the New Castle of the Undersea Devil",
-  "director": "Tetsuo Yajima",
-  "duration": "1h41"
- },
- "25600": {
-  "genre": "Action de science-fiction",
-  "director": "Kitao Sakurai",
-  "cast": [
-   "Andrew Koji",
-   "Noah Centineo",
-   "Callina Liang",
-   "Cody Rhodes"
-  ],
-  "country": "États-Unis",
-  "original": "Street Fighter",
-  "synopsis": "Street Fighter est un film américain réalisé par Kitao Sakurai et sorti en 2026. Il s'agit d'une adaptation de la série de jeux vidéo du même nom. C'est le 3e long métrage en prise de vues réelles et un reboot de la franchise de Capcom.",
-  "at": 1792736285100,
-  "duration": "2h00"
- },
- "25606": {
-  "genre": "Body horror film",
-  "duration": "1h48",
-  "minutes": 108,
-  "director": "James Watkins",
-  "cast": [
-   "Tom Rhys Harries",
-   "Naomi Ackie",
-   "Max Minghella",
-   "Eddie Marsan"
-  ],
-  "country": "Royaume-Uni, États-Unis",
-  "at": 1795944203256
- },
- "25609": {
-  "at": 1792750659261,
-  "synopsisFull": "Klara est une Amie Artificielle qui ne souhaite qu’une chose : trouver le foyer idéal. Lorsque Klara rencontre Josie, chacune perçoit immédiatement chez l’autre une âme sœur. Josie entretient une relation compliquée avec sa mère et toutes deux ont traversé de lourdes épreuves. Mais l’émerveillement sincère de Klara et sa loyauté sans faille commencent peu à peu à apaiser les blessures de cette famille et à apporter de la lumière dans l’univers complexe de Josie.",
-  "jpAt": 1792827061230,
-  "genre": "Science Fiction",
-  "country": "Etats-Unis",
-  "original": "Klara and the Sun",
-  "director": "Taika Waititi",
-  "duration": "1h56",
-  "cast": [
-   "Jenna Ortega",
-   "Mia Tharia",
-   "Amy Adams"
-  ]
- },
- "25611": {
-  "director": "Robert Guédiguian",
-  "country": "France",
-  "synopsis": "Une femme aujourd'hui est une comédie dramatique franco-italienne réalisée par Robert Guédiguian et sortie en 2026.",
-  "at": 1795858022532,
-  "cast": [
-   "Marilou Aussilloux",
-   "Ariane Ascaride",
-   "Jean-Pierre Darroussin"
-  ]
- },
- "25612": {
-  "genre": "Documentaire",
-  "duration": "1h20",
-  "minutes": 80,
-  "director": "Yuval Abraham, Rachel Szor",
-  "country": "Royaume-Uni",
-  "synopsis": "Naza, parfois stylisé NAZA, est un film documentaire britannique sorti en 2026 et réalisé par les journalistes et cinéastes israéliens Yuval Abraham et Rachel Szor, déjà auteurs du film primé No Other Land en 2024.",
-  "at": 1795857960690
- },
- "25613": {
-  "synopsis": "L'Espèce explosive est un film policier français réalisé par Sarah Arnold et sorti en 2026.",
-  "at": 1795520055369,
-  "director": "Sarah Arnold",
-  "duration": "1h35",
-  "cast": [
-   "Alexis Manenti",
-   "Ella Rumpf",
-   "Vincent Dedienne"
-  ]
  },
  "25615": {
   "genre": "Ou téléfilm biographique",
@@ -809,18 +470,6 @@
   "synopsis": "The Mongoose est un film américano-australien réalisé par Mark Vanselow et sorti en 2026. Il met en scène Liam Neeson, Marisa Tomei, Ving Rhames, Marcus Thomas, Maurice Marvel Meredith et Michael Chiklis.",
   "at": 1796034849687
  },
- "25630": {
-  "genre": "Ou téléfilm d'horreur",
-  "cast": [
-   "Mara Taquin",
-   "Karin Viard",
-   "Kim Higelin",
-   "Sami Outalbali"
-  ],
-  "country": "France, Belgique",
-  "synopsis": "Sanguine est un film franco-belge réalisé par Marion Le Corroller et sorti en 2026.",
-  "at": 1795944243084
- },
  "25631": {
   "at": 1792910697923,
   "jpAt": 1793607741555,
@@ -830,80 +479,6 @@
   "original": "Wildwood",
   "director": "Travis Knight",
   "duration": "2h11"
- },
- "25632": {
-  "at": 1792997711325,
-  "jpAt": 1792997711325,
-  "synopsisFull": "Mochy est un jeune chien au grand cœur… mais il n’a pas un physique facile… Ça ne l’empêche pas d’avoir un rêve : participer au concours du plus beau chien. Défiant tous les obstacles, il va tout faire pour réaliser ce projet fou avec le secret espoir d’y trouver l’humain qui l’aimera pour la vie.",
-  "genre": "Animation",
-  "country": "Belgique",
-  "original": "Yugly",
-  "director": "Jérémie Degruson,Yanis Belaid",
-  "duration": "1h25"
- },
- "25633": {
-  "at": 1792997712353,
-  "jpAt": 1794909315807,
-  "synopsisFull": "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible.",
-  "genre": "Animation",
-  "country": "France",
-  "director": "Louis Clichy",
-  "duration": "1h31"
- },
- "25634": {
-  "at": 1792997710299,
-  "jpAt": 1794909314546,
-  "synopsisFull": "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé ».",
-  "genre": "Animation",
-  "country": "France",
-  "director": "Arnaud Demuynck,Noé Garcia"
- },
- "25638": {
-  "at": 1792997715666,
-  "jpAt": 1794909326486,
-  "synopsisFull": "Un récit historique dramatisé sur l’ascension et la chute d’Urbain Grandier, un prêtre catholique romain du XVIIe siècle accusé de sorcellerie à la suite des prétendues possessions de Loudun, en France. LES DIABLES met également en lumière sœur Jeanne des Anges, une religieuse sexuellement réprimée qui, sans le vouloir, déclenche les accusations.",
-  "genre": "Drame",
-  "country": "Grande-Bretagne",
-  "original": "The Devils (Rep. 2026)"
- },
- "25639": {
-  "genre": "Comédie d'action",
-  "director": "Nelson Dilipkumar",
-  "cast": [
-   "Rajinikanth",
-   "Vidya Balan",
-   "Hrithik Roshan",
-   "Suraj Venjaramoodu"
-  ],
-  "country": "Inde",
-  "at": 1795602325666
- },
- "25641": {
-  "genre": "Ou téléfilm d'amour",
-  "duration": "1h45",
-  "minutes": 105,
-  "director": "Eleanor Wilson, Alex Huston Fischer",
-  "cast": [
-   "Alexander Skarsgård",
-   "Peter Dinklage",
-   "Elizabeth Debicki",
-   "Olivia Colman"
-  ],
-  "country": "États-Unis",
-  "synopsis": "Wicker, l'Homme d'osier est un drame romantique multinational réalisé par Alex Huston Fischer et Eleanor Wilson et sorti en 2026.",
-  "at": 1795520229515
- },
- "25642": {
-  "genre": "Drame",
-  "duration": "2h25",
-  "minutes": 145,
-  "director": "Marine Atlan",
-  "cast": [
-   "Antonia Buresi"
-  ],
-  "country": "France, Italie",
-  "synopsis": "La Gradiva est un film franco-italien réalisé par Marine Atlan et sorti en 2026.",
-  "at": 1795602365828
  },
  "25643": {
   "at": 1793954611921,
@@ -934,7 +509,13 @@
   "director": "Philippe de Chauveron",
   "country": "France",
   "synopsis": "Un bon patron est une comédie française réalisée par Philippe de Chauveron sortie en 2026. Il s'agit d'un remake du film espagnol El buen patrón de Fernando León de Aranoa sorti en 2021.",
-  "at": 1796034846994
+  "at": 1796034846994,
+  "duration": "1h27",
+  "cast": [
+   "Didier Bourdon",
+   "Catherine Frot",
+   "Jean-François Cayrey"
+  ]
  },
  "25649": {
   "director": "Albert Dupontel",
@@ -1022,7 +603,14 @@
   ]
  },
  "25658": {
-  "at": 1796034949359
+  "at": 1796034949359,
+  "director": "Mounia Meddour",
+  "duration": "1h26",
+  "cast": [
+   "Lilya Adad",
+   "Camille Razat",
+   "Elsa Zylberstein"
+  ]
  },
  "25659": {
   "genre": "Drame",
@@ -1033,9 +621,7 @@
   ],
   "country": "France",
   "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
-  "at": 1795337466004,
-  "jpAt": 1795337895528,
-  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
+  "at": 1796148181443
  },
  "25660": {
   "genre": "Drame",
@@ -1059,9 +645,7 @@
   ],
   "country": "France",
   "synopsis": "Mariage au goût d'orange est un film français réalisé par Christophe Honoré et sorti en 2026.",
-  "at": 1795251102750,
-  "jpAt": 1795251450243,
-  "duration": "1h55"
+  "at": 1796148282517
  },
  "25662": {
   "at": 1793954614031,
@@ -1158,35 +742,6 @@
   "jpAt": 1794909335702,
   "synopsisFull": "Les cours reprennent à Jules Ferry, le célèbre établissement n’a pas changé sa formule, aux pires élèves, les pires profs ! Lors d’un voyage scolaire, les profs et Boulard sont projetés dans le passé, en pleine bataille napoléonienne. Ils se retrouvent alors à une époque où l’école publique n’existe pas encore, et vont, sans ..."
  },
- "25678": {
-  "genre": "Documentaire",
-  "director": "Basile Monnot, Samy Bouyssié",
-  "country": "France",
-  "at": 1795520281975,
-  "duration": "1h41",
-  "cast": [
-   "Nicolas Trouvé"
-  ]
- },
- "25679": {
-  "genre": "Comédie dramatique",
-  "director": "Rudi Rosenberg",
-  "cast": [
-   "Hafsia Herzi"
-  ],
-  "country": "France",
-  "synopsis": "Quelques mots d'amour est un film français réalisé par Rudi Rosenberg et sorti en 2026. Il est présenté dans la section « Un certain regard » au Festival de Cannes 2026.",
-  "at": 1795774085150,
-  "duration": "1h37"
- },
- "25680": {
-  "at": 1794301014981,
-  "jpAt": 1794909323005,
-  "genre": "Animation",
-  "country": "France",
-  "director": "Olivier Clert",
-  "duration": "1h29"
- },
  "25681": {
   "genre": "Drame",
   "duration": "2h01",
@@ -1213,17 +768,8 @@
   ],
   "country": "France",
   "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et sorti en 2026.",
-  "at": 1796035022523
- },
- "25706": {
-  "at": 1794731595334,
-  "jpAt": 1794731595334,
-  "synopsisFull": "Pendant les vacances scolaires, Ilze, neuf ans, rejoint sa famille dans la forêt tropicale où ils vivent avec la tribu Pemón, près de la montagne du Diable. Lorsqu'à la suite d'un accident, maman doit emmener papa à l'hôpital, Ilze se porte volontaire pour s'occuper de son frère Alex, âgé de trois ans. Cependant, au lieu de faire attention à son frère, Ilze a le nez plongé dans un livre. Lorsqu'Ilze lève enfin les yeux, elle découvre qu'Alex a disparu. Tout indique qu'il s'est égaré dans la jungle. Ilze doit le ramener à la maison avant le retour de leurs parents...",
-  "genre": "Animation",
-  "country": "Lettonie",
-  "original": "Laimigie",
-  "director": "Edmunds Jansons",
-  "duration": "1h16"
+  "at": 1796035022523,
+  "duration": "1h37"
  },
  "25708": {
   "genre": "Documentaire",
@@ -1233,9 +779,6 @@
   "original": "Carlo Acutis. Il giovane santo",
   "at": 1795944305028,
   "director": "Luca Salmaso"
- },
- "25709": {
-  "at": 1796034727272
  },
  "25712": {
   "director": "Luc Picard",
@@ -1300,19 +843,6 @@
   "genre": "Science Fiction",
   "country": "Etats-Unis",
   "original": "Dune: Part Two (Rep. 2026)"
- },
- "25720": {
-  "at": 1795337890158,
-  "jpAt": 1795337890158,
-  "synopsisFull": "Le long d'une route oubliée, la famille O'Reilly vit dans une vieille caravane échouée au milieu des champs. Pa, Lisa et leurs dix enfants traversent les saisons dans ce fragile château de tôle, héritiers d'un mode de vie en sursis. Menacés d'expulsion, leur équilibre de fortune vacille mais ils résistent, fidèles à leurs traditions. Les enfants rient, les chiens aboient, la caravane tient encore, mais pour combien de temps ?",
-  "genre": "Documentaire",
-  "country": "Irlande",
-  "original": "Tin Castle",
-  "director": "Alexander Murphy",
-  "duration": "1h36",
-  "cast": [
-   "Lisa O'Reilly"
-  ]
  },
  "25723": {
   "genre": "Comédie",
