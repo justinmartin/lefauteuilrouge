@@ -44,14 +44,13 @@
   "country": "France"
  },
  "25223": {
-  "genre": "Et téléfilm d'action",
-  "director": "Yuen Woo-ping",
-  "country": "République populaire de Chine",
-  "synopsis": "Le Sabre des gardiens, parfois connu sous sa traduction anglaise Blades of the Guardians, est un wu xia pian chinois réalisé par Yuen Woo-ping et sorti en 2026.",
-  "at": 1793954104233,
-  "jpAt": 1793954604487,
-  "synopsisFull": "Sous la dynastie Sui, en Chine, durant le règne oppressif de l’empereur Yang Guang. Biao Ren, un mercenaire chevronné se retrouve mêlé à un complot.",
-  "original": "Blades of the Guardians"
+  "at": 1796253700024,
+  "duration": "2h06",
+  "cast": [
+   "Jing Wu",
+   "Nicholas Tse",
+   "Yosh Yu"
+  ]
  },
  "25285": {
   "at": 1792750678846,
@@ -84,7 +83,14 @@
   "synopsisFull": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au massacre des innocents.? Pour sauver son enfant, Marie doit fuir et protéger celui que les prophéties annoncent comme le Sauveur du monde. Alors que la violence se propage et que l’espoir s’éteint, la véritable bataille commence - non pour la conquête d’un trône, mais pour sauver l’âme de l’humanité.",
   "genre": "Drame",
   "country": "Etats-Unis",
-  "original": "Zero A.D."
+  "original": "Zero A.D.",
+  "director": "Alejandro Monteverde",
+  "duration": "1h55",
+  "cast": [
+   "Deva Cassel",
+   "Sam Worthington",
+   "Ben Mendelsohn"
+  ]
  },
  "25300": {
   "genre": "Drame",
@@ -105,18 +111,20 @@
   "original": "Jumanji: Open World"
  },
  "25336": {
-  "at": 1792827075029,
-  "jpAt": 1795251444072,
-  "original": "Focker-In-Law",
-  "director": "John Hamburg",
-  "duration": "1h46",
-  "cast": [
-   "Ben Stiller",
-   "Robert De Niro",
-   "Ariana Grande"
-  ],
   "genre": "Comédie",
-  "country": "Etats-Unis"
+  "duration": "1h45",
+  "minutes": 105,
+  "director": "John Hamburg",
+  "cast": [
+   "Robert De Niro",
+   "Ben Stiller",
+   "Teri Polo",
+   "Blythe Danner"
+  ],
+  "country": "États-Unis",
+  "original": "Focker In-Law",
+  "synopsis": "Mon beau-père, ma belle-fille et moi, ou La Nouvelle belle-famille au Québec, est une comédie américaine réalisée par John Hamburg et sortie en 2026.",
+  "at": 1796253661408
  },
  "25392": {
   "genre": "LGBT",
@@ -188,7 +196,13 @@
   "duration": "1h50",
   "minutes": 110,
   "original": "Viatge al país dels blancs",
-  "at": 1796148642605
+  "at": 1796148642605,
+  "director": "Dani Sancho",
+  "cast": [
+   "Victor Say",
+   "Emma Vilarasau",
+   "Benjamin Adams"
+  ]
  },
  "25481": {
   "at": 1792750687953,
@@ -296,14 +310,17 @@
   "director": "Lauriane Escaffre,Yvo Muller"
  },
  "25553": {
-  "at": 1795602465324,
-  "director": "Matthieu Rumani,Nicolas Slomka",
-  "duration": "1h31",
+  "genre": "Comédie",
+  "director": "Matthieu Rumani, Nicolas Slomka",
   "cast": [
    "Kristin Scott Thomas",
-   "Alex Lutz",
-   "Pascale Arbillot"
-  ]
+   "Guillermo Guiz",
+   "Anaïde Rozam",
+   "Panayotis Pascot"
+  ],
+  "country": "France",
+  "synopsis": "Camembert est une comédie française écrite et réalisée par Matthieu Rumani et Nicolas Slomka, sortie en 2026.",
+  "at": 1796253610878
  },
  "25556": {
   "director": "Cédric Kahn",
@@ -321,7 +338,13 @@
   "director": "Martin Provost",
   "country": "France",
   "synopsis": "Demain je tombe amoureux est un film franco-belge réalisé par Martin Provost et sorti en 2026.",
-  "at": 1795858146658
+  "at": 1795858146658,
+  "duration": "1h47",
+  "cast": [
+   "Fabrice Luchini",
+   "Emmanuelle Devos",
+   "Chiara Mastroianni"
+  ]
  },
  "25559": {
   "genre": "Comédie dramatique",
@@ -365,8 +388,7 @@
    "Léa Seydoux"
   ],
   "country": "Autriche, Allemagne",
-  "synopsis": "Gentle Monster est un film dramatique franco-germano-autrichien réalisé par Marie Kreutzer et sorti en 2026.",
-  "at": 1795520606837
+  "at": 1796253968379
  },
  "25571": {
   "genre": "Ou téléfilm musical",
@@ -621,7 +643,8 @@
   ],
   "country": "France",
   "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
-  "at": 1796148181443
+  "at": 1796148181443,
+  "duration": "1h42"
  },
  "25660": {
   "genre": "Drame",
@@ -645,7 +668,8 @@
   ],
   "country": "France",
   "synopsis": "Mariage au goût d'orange est un film français réalisé par Christophe Honoré et sorti en 2026.",
-  "at": 1796148282517
+  "at": 1796148282517,
+  "duration": "1h55"
  },
  "25662": {
   "at": 1793954614031,
@@ -704,7 +728,8 @@
   "at": 1794214104269,
   "jpAt": 1794909332355,
   "synopsisFull": "Dans le futur, les humains cohabitent avec les extraterrestres. Le dernier détective privé humain est engagé pour enquêter sur la fidélité d'une célèbre pop star.",
-  "director": "Brad Bird"
+  "director": "Brad Bird",
+  "duration": "1h59"
  },
  "25675": {
   "genre": "Thriller",
@@ -755,7 +780,7 @@
   ],
   "country": "États-Unis",
   "synopsis": "Club Kid est un film américain écrit et réalisé par Jordan Firstman, sorti en 2026.",
-  "at": 1795602425626
+  "at": 1796253585716
  },
  "25705": {
   "genre": "Drame",
@@ -807,7 +832,14 @@
  },
  "25714": {
   "at": 1794818418388,
-  "jpAt": 1794818418388
+  "jpAt": 1794818418388,
+  "director": "Olivier Ducray",
+  "duration": "1h37",
+  "cast": [
+   "Yvan Attal",
+   "Charlotte Gainsbourg",
+   "Pierre Deladonchamps"
+  ]
  },
  "25715": {
   "director": "Louis-Julien Petit",
@@ -858,7 +890,18 @@
   "at": 1795427546607
  },
  "25724": {
-  "at": 1795520705451
+  "genre": "Thriller psychologique",
+  "director": "Florian Zeller",
+  "cast": [
+   "Penélope Cruz",
+   "Javier Bardem",
+   "Stephen Graham",
+   "Paul Dano"
+  ],
+  "country": "France, Espagne",
+  "synopsis": "Bunker est un film franco-espagnol réalisé par Florian Zeller et sorti en 2026.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a1/Bunker_2026_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "at": 1796254022972
  },
  "25728": {
   "director": "Christine Edzard",
