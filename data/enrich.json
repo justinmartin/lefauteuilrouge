@@ -1,13 +1,13 @@
 {
  "24471": {
   "at": 1792827095190,
-  "jpAt": 1795251464833,
+  "jpAt": 1796352042277,
   "genre": "Animation",
   "country": "Etats-Unis"
  },
  "24539": {
   "at": 1792827079613,
-  "jpAt": 1795251451270,
+  "jpAt": 1796352003676,
   "director": "- Russo (brothers)",
   "genre": "Comicbook",
   "country": "Etats-Unis"
@@ -32,14 +32,14 @@
  },
  "24982": {
   "at": 1792827094281,
-  "jpAt": 1795251463813,
+  "jpAt": 1796352041234,
   "director": "Shawn Levy",
   "genre": "Fantasy",
   "country": "Etats-Unis"
  },
  "25045": {
   "at": 1792827075962,
-  "jpAt": 1795251446145,
+  "jpAt": 1796351993833,
   "genre": "Animation",
   "country": "France"
  },
@@ -50,7 +50,13 @@
    "Jing Wu",
    "Nicholas Tse",
    "Yosh Yu"
-  ]
+  ],
+  "jpAt": 1796351992770,
+  "synopsisFull": "Fin de la dynastie Sui, vers l’an 600, en Chine. Dao Ma, ancien soldat devenu chasseur de primes, accepte d’escorter un mystérieux personnage masqué jusqu’à Chang’an, afin de s’acquitter d’une dette envers son vénérable ami, le chef du Clan Mo. Le passager se révèle être Zhi Shi Lang, chef de la Rébellion des Fleurs et homme le plus recherché de l’empire. Accompagné de son jeune neveu Xiao Qi et d’Ayuya, la fille du chef Mo, Dao Ma traverse les confins occidentaux de la Route de la Soie, alors que clans rivaux, chasseurs de primes et forces impériales se lancent à leurs trousses...",
+  "genre": "Aventure - Action",
+  "country": "Chine",
+  "original": "Blades of the Guardians",
+  "director": "Yuen Woo-Ping"
  },
  "25285": {
   "at": 1792750678846,
@@ -75,7 +81,9 @@
   ],
   "country": "Royaume-Uni, États-Unis",
   "synopsis": "Wild Horse Nine est un film américano-britanniquo-chilien réalisé par Martin McDonagh et sorti en 2026. Il met en scène John Malkovich, Sam Rockwell, Steve Buscemi, Parker Posey et Tom Waits.",
-  "at": 1795944302832
+  "at": 1795944302832,
+  "jpAt": 1796351968727,
+  "synopsisFull": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
  },
  "25294": {
   "at": 1794214107609,
@@ -101,11 +109,13 @@
   "country": "France, Italie",
   "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et dont la sortie est prévue en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
   "at": 1796035085370,
-  "duration": "2h12"
+  "duration": "2h12",
+  "jpAt": 1796352000370,
+  "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
  },
  "25301": {
   "at": 1792827082367,
-  "jpAt": 1795251455574,
+  "jpAt": 1796352011424,
   "genre": "Aventure - Action",
   "country": "Etats-Unis",
   "original": "Jumanji: Open World"
@@ -138,12 +148,14 @@
    "Milo Quifes"
   ],
   "country": "Espagne, France",
-  "at": 1796148324997
+  "at": 1796148324997,
+  "jpAt": 1796352004852,
+  "synopsisFull": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
  },
  "25410": {
   "at": 1792750689018,
   "synopsisFull": "Le mammouth Manny, le tigre à dents de sabre Diego, le paresseux Sid, la belette borgne Buck et la mammouth femelle Ellie, sans oublier les chasseurs de noisettes invétérés que sont Scrat et Baby Scrat, ou bien encore les turbulents opossums Crash et Eddie. Jaillissant d’un volcan en pleine éruption, tous se lancent bientôt tête baissée dans une nouvelle aventure déjantée au cours de laquelle, entre dinosaures et coulées de lave, ils vont être amenés à arpenter des recoins encore inexplorés du Monde perdu…",
-  "jpAt": 1795251462787,
+  "jpAt": 1796352037033,
   "genre": "Animation",
   "country": "Etats-Unis",
   "original": "Ice Age: Boiling Point"
@@ -160,11 +172,13 @@
   ],
   "country": "États-Unis",
   "synopsis": "Paper Tiger est un film américain réalisé par James Gray et sorti en 2026.",
-  "at": 1795944545757
+  "at": 1795944545757,
+  "jpAt": 1796351989505,
+  "synopsisFull": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
  },
  "25437": {
   "at": 1792827086040,
-  "jpAt": 1795251457636,
+  "jpAt": 1796352019010,
   "genre": "Horreur",
   "country": "Etats-Unis",
   "original": "Werwulf"
@@ -182,12 +196,14 @@
   ],
   "country": "États-Unis",
   "synopsis": "I Play Rocky est un film américain réalisé par Peter Farrelly, sorti en 2026.",
-  "at": 1795858390223
+  "at": 1795858390223,
+  "jpAt": 1796352010359,
+  "synopsisFull": "Un acteur en difficulté avec un visage partiellement paralysé et un trouble de l’élocution écrit un scénario qu’un grand studio de cinéma veut acheter. Mais l’acteur refuse de le vendre à moins de pouvoir jouer le rôle principal. Refusant une offre d’argent qui pourrait changer sa vie, il travaille pour des centimes afin que le film soit réalisé avec lui dans le rôle principal."
  },
  "25469": {
   "at": 1792750685873,
   "synopsisFull": "Le Royaume d’Orïsha nous plonge dans le monde épique et fantastique d'Orïsha, une jeune femme qui se lance dans une quête pour rendre à son peuple la magie qui lui a été violemment arrachée. Avec son frère, elle s'allie à la fille et au fils du roi afin de lutter contre son règne brutal.",
-  "jpAt": 1795251459694,
+  "jpAt": 1796352026465,
   "genre": "Fantasy",
   "country": "Etats-Unis",
   "original": "Children of Blood and Bone"
@@ -202,7 +218,11 @@
    "Victor Say",
    "Emma Vilarasau",
    "Benjamin Adams"
-  ]
+  ],
+  "jpAt": 1796352033834,
+  "synopsisFull": "L’histoire d’Ousman Umar, un jeune Ghanéen fasciné par la mystérieuse terre des hommes blancs, qui quitte son village et se lance dans un voyage vers l’Europe",
+  "genre": "Drame",
+  "country": "Espagne"
  },
  "25481": {
   "at": 1792750687953,
@@ -238,7 +258,7 @@
  "25483": {
   "at": 1792750686888,
   "synopsisFull": "Paris, 1914. Une série de meurtres spectaculaires secoue la ville. Sur chaque scène de crime, une signature tracée à la craie comme une déclaration de guerre : la lettre « F »… La presse s’emballe, l’opinion publique vacille. L’inspecteur Juve se lance à la poursuite d’un ennemi sans visage, insaisissable, dont les méthodes défient toute logique, toute morale… Fantômas. Le combat s’engage entre les deux hommes avant que le monde ne bascule dans le chaos…",
-  "jpAt": 1795251460724,
+  "jpAt": 1796352029641,
   "genre": "Aventure - Action",
   "country": "France"
  },
@@ -254,7 +274,9 @@
   ],
   "country": "Pologne, Grèce",
   "synopsis": "Hot Spot est un film multinational réalisé par Agnieszka Smoczyńska et sorti en 2026. Il met en scène Andrzej Konopka, Noomi Rapace et Reika Kirishima dans les rôles principaux.",
-  "at": 1795944664839
+  "at": 1795944664839,
+  "jpAt": 1796351999318,
+  "synopsisFull": "Dans une société gouvernée par une IA sensible, un détective privé enquêtant sur un meurtre tombe sur un groupe rebelle capable d'ébranler le chef numérique."
  },
  "25526": {
   "genre": "Ou téléfilm de casse",
@@ -275,7 +297,7 @@
  "25548": {
   "at": 1792750672443,
   "synopsisFull": "Adolescente impulsive et anticonformiste, Billie est tout le contraire d’Alice - sa mère - une femme prudente et réfléchie. Lorsque la jeune fille libère accidentellement des pouvoirs magiques qu’elle ignorait, elle se retrouve propulsée bien au-delà de son domicile, vers un royaume magique appelé Hexe où elle est accueillie par Madame Quill – une plume enchantée – et Elias Quire, un journal merveilleux. Au fil d’un périple riche en rebondissements, Billie découvre des mystères familiaux qui pourraient changer à jamais le monde magique des sorcières…",
-  "jpAt": 1795251440959,
+  "jpAt": 1796351987300,
   "genre": "Animation",
   "country": "Etats-Unis",
   "original": "Hexed",
@@ -292,7 +314,10 @@
    "Denis Ménochet",
    "André Dussollier",
    "Reda Kateb"
-  ]
+  ],
+  "jpAt": 1796351982977,
+  "synopsisFull": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
+  "country": "France"
  },
  "25551": {
   "cast": [
@@ -320,7 +345,10 @@
   ],
   "country": "France",
   "synopsis": "Camembert est une comédie française écrite et réalisée par Matthieu Rumani et Nicolas Slomka, sortie en 2026.",
-  "at": 1796253610878
+  "at": 1796253610878,
+  "jpAt": 1796351981917,
+  "synopsisFull": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…",
+  "duration": "1h31"
  },
  "25556": {
   "director": "Cédric Kahn",
@@ -331,7 +359,10 @@
    "Zoé Monpart",
    "Malou Khebizi",
    "Kenji Peyran"
-  ]
+  ],
+  "jpAt": 1796351977587,
+  "synopsisFull": "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André…tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser.",
+  "genre": "Drame"
  },
  "25557": {
   "genre": "Comédie",
@@ -344,21 +375,19 @@
    "Fabrice Luchini",
    "Emmanuelle Devos",
    "Chiara Mastroianni"
-  ]
+  ],
+  "jpAt": 1796351988348,
+  "synopsisFull": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
  },
  "25559": {
-  "genre": "Comédie dramatique",
   "duration": "2h20",
   "minutes": 140,
+  "at": 1796351627397,
+  "jpAt": 1796352008113,
+  "synopsisFull": "La suite des aventures du cascadeur tranquille, Cliff Booth.",
   "director": "David Fincher",
-  "cast": [
-   "Brad Pitt",
-   "Scott Caan",
-   "Elizabeth Debicki",
-   "Yahya Abdul-Mateen II"
-  ],
-  "country": "États-Unis, Royaume-Uni",
-  "at": 1795602628927
+  "genre": "Drame",
+  "country": "Etats-Unis"
  },
  "25561": {
   "genre": "Ou téléfilm biographique",
@@ -388,7 +417,9 @@
    "Léa Seydoux"
   ],
   "country": "Autriche, Allemagne",
-  "at": 1796253968379
+  "at": 1796253968379,
+  "jpAt": 1796352021222,
+  "synopsisFull": "Lucy et Philip sont heureux, ils viennent d’emménager avec leur fils dans une maison de campagne près de Munich. Un matin, leur vie bascule lorsque la police se présente à leur domicile pour arrêter Philip et saisir ses ordinateurs. Bouleversée, Lucy cherche la vérité sur son mari. Qui est-il réellement ? Doit-elle l’éloigner de son fils ?"
  },
  "25571": {
   "genre": "Ou téléfilm musical",
@@ -403,7 +434,9 @@
   ],
   "country": "États-Unis",
   "synopsis": "Mona ou Le début au Québec est un film américain réalisé par Jesse Eisenberg et sorti en 2026. Il met en scène Julianne Moore, dans le rôle d'une femme au foyer qui passe une audition pour une comédie musicale dirigée par un metteur en scène haut en couleur incarné par Paul Giamatti.",
-  "at": 1796148429541
+  "at": 1796148429541,
+  "jpAt": 1796352020067,
+  "synopsisFull": "Une femme timide se retrouve inopinément dans une production locale d'une comédie musicale. Sous le charme d'un metteur en scène énergique et énigmatique, elle se perd dans son rôle."
  },
  "25572": {
   "director": "Michaël R. Roskam",
@@ -416,7 +449,9 @@
   "country": "Belgique",
   "synopsis": "Le Faux Soir est un film belgo-français réalisé par Michaël R. Roskam et sorti en 2026.",
   "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Le_Faux_Soir_%282026%29_cast_B.jpg/500px-Le_Faux_Soir_%282026%29_cast_B.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "at": 1795774388368
+  "at": 1795774388368,
+  "jpAt": 1796352022273,
+  "synopsisFull": "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d’articles ridiculisant l’occupant. Ceci est la folle aventure et l’histoire vraie du faux numéro d’un vrai journal…"
  },
  "25573": {
   "genre": "Drame",
@@ -429,7 +464,9 @@
   ],
   "country": "États-Unis",
   "synopsis": "Behemoth! est un film américain réalisé par Tony Gilroy et sorti en 2026. Il met en scène Pedro Pascal, Olivia Wilde, Eva Victor et Will Arnett.",
-  "at": 1795858206613
+  "at": 1795858206613,
+  "jpAt": 1796351996059,
+  "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
  },
  "25615": {
   "genre": "Ou téléfilm biographique",
@@ -476,7 +513,9 @@
   ],
   "country": "États-Unis",
   "synopsis": "You Can See Everything est un film documentaire américain réalisé par Nathan Fielder et Lance Oppenheim et sorti en 2026.",
-  "at": 1795774329052
+  "at": 1795774329052,
+  "jpAt": 1796352013644,
+  "synopsisFull": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans."
  },
  "25629": {
   "genre": "Et téléfilm d'action",
@@ -490,7 +529,9 @@
   ],
   "country": "États-Unis, Australie",
   "synopsis": "The Mongoose est un film américano-australien réalisé par Mark Vanselow et sorti en 2026. Il met en scène Liam Neeson, Marisa Tomei, Ving Rhames, Marcus Thomas, Maurice Marvel Meredith et Michael Chiklis.",
-  "at": 1796034849687
+  "at": 1796034849687,
+  "jpAt": 1796351973038,
+  "synopsisFull": "Le héros de guerre, Ryan « Fang » Flanagan, est accusé d'un crime qu'il n'a pas commis. N'ayant plus rien à perdre, il entraîne la police dans une course-poursuite à travers le pays, retransmise en direct à la télévision."
  },
  "25631": {
   "at": 1792910697923,
@@ -504,7 +545,7 @@
  },
  "25643": {
   "at": 1793954611921,
-  "jpAt": 1795166241183,
+  "jpAt": 1796352001565,
   "genre": "Animation",
   "country": "Etats-Unis",
   "original": "The Cat in the Hat (2026)"
@@ -537,18 +578,19 @@
    "Didier Bourdon",
    "Catherine Frot",
    "Jean-François Cayrey"
-  ]
+  ],
+  "jpAt": 1796351967571,
+  "synopsisFull": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?",
+  "genre": "Comédie"
  },
  "25649": {
   "director": "Albert Dupontel",
   "synopsis": "Il faut brûler maman est un film français écrit et réalisé par Albert Dupontel et sorti en novembre 2026.",
-  "at": 1795687271487,
-  "duration": "1h21",
-  "cast": [
-   "Louise Coldefy",
-   "Julia Piaton",
-   "Artus"
-  ]
+  "at": 1796351443385,
+  "jpAt": 1796351974205,
+  "synopsisFull": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?",
+  "genre": "Comédie",
+  "country": "France"
  },
  "25650": {
   "genre": "Drame",
@@ -595,34 +637,28 @@
    "Michael Maertens"
   ],
   "country": "Allemagne",
-  "synopsis": "Le Bois de Klara est un drame historique franco-allemand réalisé par Volker Schlöndorff et sorti en 2026. Il s'agit d'une adaptation du roman partiellement autobiographique Le Bois de Klara (de) de Jenny Erpenbeck, paru en 2007.",
-  "at": 1795687745967
+  "synopsis": "Le Bois de Klara est un drame historique franco-allemand réalisé par Volker Schlöndorff et sorti en 2026. Il s'agit d'une adaptation du roman partiellement autobiographique Le Bois de Klara de Jenny Erpenbeck, paru en 2007.",
+  "at": 1796351944149,
+  "jpAt": 1796352040189,
+  "synopsisFull": "Une maison située au bord d'un lac près de Berlin devient le témoin d'un siècle d'événements qui ont remodelé le monde qui l'entoure : la montée du nazisme et les ravages de la guerre, l'occupation soviétique, la réunification de l'Allemagne et l'aube d'une ère nouvelle.",
+  "genre": "Drame",
+  "original": "Heimsuchung - Eine Jahrhundertgeschichte"
  },
  "25656": {
-  "genre": "Ou téléfilm criminel",
   "duration": "1h28",
   "minutes": 88,
-  "director": "Noah Segan",
-  "cast": [
-   "John Gallagher",
-   "John Turturro",
-   "Victoria Moroles"
-  ],
-  "country": "États-Unis",
-  "at": 1795602688899
+  "at": 1796351687530,
+  "jpAt": 1796352014803,
+  "synopsisFull": "Harry est le dernier pickpocket de New York.\nAlors que l'argent liquide se fait rare, il continue d'exercer son art en toute discrétion.\nUn jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…",
+  "genre": "Drame",
+  "country": "Etats-Unis"
  },
  "25657": {
-  "at": 1793954608721,
-  "jpAt": 1795166239981,
+  "at": 1796351507225,
+  "jpAt": 1796351995002,
+  "synopsisFull": "En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire qui terrorise les commerçants du centre commercial Silver Bell.\nMais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël",
   "genre": "Aventure - Action",
-  "country": "Etats-Unis",
-  "director": "Tommy Wirkola",
-  "duration": "1h50",
-  "cast": [
-   "David Harbour",
-   "Kristen Bell",
-   "Jared Harris"
-  ]
+  "country": "Etats-Unis"
  },
  "25658": {
   "at": 1796034949359,
@@ -632,7 +668,11 @@
    "Lilya Adad",
    "Camille Razat",
    "Elsa Zylberstein"
-  ]
+  ],
+  "jpAt": 1796351984026,
+  "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
+  "genre": "Comédie dramatique",
+  "country": "France"
  },
  "25659": {
   "genre": "Drame",
@@ -644,7 +684,9 @@
   "country": "France",
   "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
   "at": 1796148181443,
-  "duration": "1h42"
+  "duration": "1h42",
+  "jpAt": 1796351990556,
+  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
  },
  "25660": {
   "genre": "Drame",
@@ -656,7 +698,9 @@
    "Clara Pacini"
   ],
   "country": "France",
-  "at": 1795944625256
+  "at": 1795944625256,
+  "jpAt": 1796351997118,
+  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
  },
  "25661": {
   "genre": "Comédie dramatique",
@@ -669,18 +713,19 @@
   "country": "France",
   "synopsis": "Mariage au goût d'orange est un film français réalisé par Christophe Honoré et sorti en 2026.",
   "at": 1796148282517,
-  "duration": "1h55"
+  "duration": "1h55",
+  "jpAt": 1796352002619
  },
  "25662": {
   "at": 1793954614031,
-  "jpAt": 1795166242259,
+  "jpAt": 1796352009192,
   "original": "The Angry Birds Movie 3"
  },
  "25663": {
   "country": "France",
   "synopsis": "Avis de Tempête est un téléfilm franco-belge, écrit par Fabienne Lesieur et Victor Pavy, réalisé par Bruno Garcia et diffusé pour la première fois en Belgique le 18 septembre 2020, en Suisse le 22 septembre 2020 et en France le 26 septembre 2020.",
   "at": 1795251247493,
-  "jpAt": 1795251456598
+  "jpAt": 1796352015849
  },
  "25664": {
   "genre": "Ou téléfilm biographique",
@@ -693,7 +738,9 @@
   ],
   "country": "États-Unis",
   "synopsis": "Madden est un film américain réalisé par David O. Russell et sorti en 2026. Il s'agit d'un film biographique sur John Madden. Le film s'intéresse à sa carrière à succès en tant qu'entraîneur de football américain ainsi qu'à sa participation au développement du jeu vidéo Madden NFL.",
-  "at": 1796034961409
+  "at": 1796034961409,
+  "jpAt": 1796351986139,
+  "synopsisFull": "Inspiré de la vie d'une icône américaine adorée de tous, Madden retrace le parcours incroyable de John Madden aux côtés de son meilleur ami et visionnaire Al Davis – d'un partenariat couronné par une victoire au Super Bowl avec les Raiders, à sa consécration en tant que voix la plus emblématique du football américain, jusqu'à la création du jeu vidéo mondialement célèbre Madden NFL."
  },
  "25666": {
   "genre": "Et téléfilm d'action",
@@ -706,8 +753,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Ghost Soldier is a 2026 American action film directed by William Eubank and written by Chris Papasadero. It stars Jim Caviezel, Olivia Thirlby, Beau Knapp, Garret Dillahunt, and Shea Whigham.",
-  "at": 1795337823325,
-  "jpAt": 1795337901021
+  "at": 1796351825668,
+  "jpAt": 1796352034907
  },
  "25668": {
   "genre": "Ou téléfilm épique",
@@ -726,7 +773,7 @@
  },
  "25674": {
   "at": 1794214104269,
-  "jpAt": 1794909332355,
+  "jpAt": 1796352006951,
   "synopsisFull": "Dans le futur, les humains cohabitent avec les extraterrestres. Le dernier détective privé humain est engagé pour enquêter sur la fidélité d'une célèbre pop star.",
   "director": "Brad Bird",
   "duration": "1h59"
@@ -760,11 +807,12 @@
   ],
   "country": "Canada, France",
   "synopsis": "Maudits Français est un film franco-québécois réalisé par Émile Gaudreault et dont la sortie est prévue en 2027. Il est coscénarisée avec Guy Laurent.",
-  "at": 1795602852049
+  "at": 1795602852049,
+  "jpAt": 1796352035953
  },
  "25677": {
   "at": 1794214108710,
-  "jpAt": 1794909335702,
+  "jpAt": 1796352031728,
   "synopsisFull": "Les cours reprennent à Jules Ferry, le célèbre établissement n’a pas changé sa formule, aux pires élèves, les pires profs ! Lors d’un voyage scolaire, les profs et Boulard sont projetés dans le passé, en pleine bataille napoléonienne. Ils se retrouvent alors à une époque où l’école publique n’existe pas encore, et vont, sans ..."
  },
  "25681": {
@@ -780,7 +828,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Club Kid est un film américain écrit et réalisé par Jordan Firstman, sorti en 2026.",
-  "at": 1796253585716
+  "at": 1796253585716,
+  "jpAt": 1796351970946
  },
  "25705": {
   "genre": "Drame",
@@ -794,7 +843,9 @@
   "country": "France",
   "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et sorti en 2026.",
   "at": 1796035022523,
-  "duration": "1h37"
+  "duration": "1h37",
+  "jpAt": 1796351991603,
+  "synopsisFull": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. Entraîné depuis toujours par son père, ils rêvent ensemble de décrocher leur premier grand titre à Paris. L’arrivée d’un nouveau rival va bouleverser ses certitudes. Sacha devra faire face à un autre défi : l’amour. Un adversaire inattendu, aussi puissant que redoutable."
  },
  "25708": {
   "genre": "Documentaire",
@@ -803,7 +854,9 @@
   "country": "Italie",
   "original": "Carlo Acutis. Il giovane santo",
   "at": 1795944305028,
-  "director": "Luca Salmaso"
+  "director": "Luca Salmaso",
+  "jpAt": 1796351969787,
+  "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde."
  },
  "25712": {
   "director": "Luc Picard",
@@ -815,7 +868,8 @@
   ],
   "country": "Canada",
   "synopsis": "Rédemptions est un film québécois écrit et réalisé par Luc Picard, sorti en 2026.",
-  "at": 1796035209105
+  "at": 1796035209105,
+  "jpAt": 1796352005906
  },
  "25713": {
   "genre": "Comédie dramatique",
@@ -828,11 +882,12 @@
   ],
   "country": "France, Italie",
   "synopsis": "Roma elastica est une comédie dramatique franco-italienne écrite et réalisée par Bertrand Mandico et sortie en 2026. Le film est présenté en avant-première mondiale au festival de Cannes 2026.",
-  "at": 1796035272171
+  "at": 1796035272171,
+  "jpAt": 1796352012472
  },
  "25714": {
   "at": 1794818418388,
-  "jpAt": 1794818418388,
+  "jpAt": 1796352016896,
   "director": "Olivier Ducray",
   "duration": "1h37",
   "cast": [
@@ -843,16 +898,17 @@
  },
  "25715": {
   "director": "Louis-Julien Petit",
-  "at": 1796035323607
+  "at": 1796035323607,
+  "jpAt": 1796352017954
  },
  "25716": {
   "at": 1794818420671,
-  "jpAt": 1794818420671,
+  "jpAt": 1796352023317,
   "original": "Lords of War"
  },
  "25717": {
   "at": 1794909328859,
-  "jpAt": 1794909328859,
+  "jpAt": 1796351975256,
   "synopsisFull": "L'histoire de Paul Atreides, jeune homme aussi doué que brillant, voué à connaître un destin hors du commun qui le dépasse totalement. Car s'il veut préserver l'avenir de sa famille et de son peuple, il devra se rendre sur la planète la plus dangereuse de l'univers – la seule à même de fournir la ressource la plus précieuse au monde, capable de décupler la puissance de l'humanité. Tandis que des forces maléfiques se disputent le contrôle de cette planète, seuls ceux qui parviennent à dominer leur peur pourront survivre…",
   "director": "Denis Villeneuve",
   "genre": "Science Fiction",
@@ -865,7 +921,8 @@
   "director": "Wim Wenders",
   "country": "Allemagne, France",
   "original": "From Inside Out – Die Architektur von Peter Zumthor",
-  "at": 1795944971665
+  "at": 1795944971665,
+  "jpAt": 1796352032775
  },
  "25719": {
   "at": 1795337893468,
@@ -875,6 +932,22 @@
   "genre": "Science Fiction",
   "country": "Etats-Unis",
   "original": "Dune: Part Two (Rep. 2026)"
+ },
+ "25721": {
+  "at": 1796352027513,
+  "jpAt": 1796352027513,
+  "synopsisFull": "L'architecte Tate Donovan se rend à Cape Cod pour concevoir la maison d'été de son meilleur ami. Il y rencontre Wren, une jeune femme qui lui fait remettre en question tout ce qu'il sait de son monde...",
+  "director": "M. Night Shyamalan",
+  "genre": "Fantasy",
+  "country": "Etats-Unis",
+  "original": "Remain"
+ },
+ "25722": {
+  "at": 1796352028570,
+  "jpAt": 1796352028570,
+  "synopsisFull": "Adam est somnambule : dès qu’il s’endort, il change totalement de personnalité… et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n’ a aucun souvenir de ce qui s’est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison.",
+  "genre": "Comédie",
+  "country": "France"
  },
  "25723": {
   "genre": "Comédie",
@@ -887,7 +960,8 @@
   ],
   "country": "États-Unis, Royaume-Uni",
   "synopsis": "Artificial est un film américano-britannique réalisé par Luca Guadagnino et dont la sortie est prévue en 2026.",
-  "at": 1795427546607
+  "at": 1795427546607,
+  "jpAt": 1796352024360
  },
  "25724": {
   "genre": "Thriller psychologique",
@@ -901,20 +975,55 @@
   "country": "France, Espagne",
   "synopsis": "Bunker est un film franco-espagnol réalisé par Florian Zeller et sorti en 2026.",
   "poster": "https://upload.wikimedia.org/wikipedia/en/a/a1/Bunker_2026_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1796254022972
+  "at": 1796254022972,
+  "jpAt": 1796352025416,
+  "synopsisFull": "Un architecte de renom se voit proposer de concevoir, dans le plus grand secret, un bunker de survie pour un milliardaire convaincu que la fin du monde est proche. Tandis qu’il se laisse séduire par ce projet moralement ambigu, son épouse commence à remettre en question leur mariage. Après 17 ans de vie commune, ont-ils encore les mêmes ..."
+ },
+ "25725": {
+  "at": 1796352038082,
+  "jpAt": 1796352038082,
+  "synopsisFull": "Venise, ses canaux, ses superstitions. Après avoir arpenté pendant des années les rues de la Cité des Doges, Nero, un chat noir au passé bien rempli, commence à se demander s’il a vraiment mené les bonnes vies. Endetté comme jamais auprès de Rocco - le parrain de la pègre locale - il se retrouve dans une situation tellement délicate ...",
+  "original": "Gatto"
+ },
+ "25726": {
+  "at": 1796352039133,
+  "jpAt": 1796352039133,
+  "original": "The Exorcist: Martyrs"
+ },
+ "25727": {
+  "genre": "Comédie d'action",
+  "director": "Adam Shankman",
+  "cast": [
+   "Arnold Schwarzenegger",
+   "Alan Ritchson",
+   "Awkwafina",
+   "Michael Cyril Creighton"
+  ],
+  "country": "États-Unis",
+  "original": "The Man with the Bag",
+  "synopsis": "L'Homme à la hotte est un film américain réalisé par Adam Shankman et sorti le 2 décembre 2026 sur Prime Video. Cette comédie d'action fantastique met en vedette Alan Ritchson, Arnold Schwarzenegger, Awkwafina, Liza Koshy, Kyle Mooney, Adrian Martinez, Jane Krakowski et Ken Jeong.",
+  "at": 1796351527823,
+  "jpAt": 1796351998164,
+  "synopsisFull": "Lorsque le sac rouge emblématique du Père Noël est volé par une elfe rebelle qui lui en veut, Noël se retrouve soudainement menacé. Alors que la plus grande nuit de l’année approche à grands pas, le Père Noël recrute un voleur figurant sur sa « liste des méchants », qui rassemble rapidement une équipe de marginaux aux talents criminels — avec un peu d’aide de la part des elfes et des rennes — pour mener à bien le coup le plus inattendu de leur vie."
  },
  "25728": {
   "director": "Christine Edzard",
   "country": "Royaume-Uni",
   "synopsis": "The Nightingale is a 1981 film directed by Christine Edzard and produced by Richard B. Goodwin at Sands Films Studios in London. The film features Richard Goolden, Mandy Carlin and John Dalby.",
-  "at": 1796035509098
+  "at": 1796035509098,
+  "jpAt": 1796352030685,
+  "synopsisFull": "Vianne et Isabelle, deux soeurs fraîchement majeures, voient leur quoditien bouleversé avec l'entrée en guerre de la France contre le régime nazi. Sous l'occupation allemande, elles rentrent dans un réseau de résistantes qui, avec des aviateurs alliés, cachent des enfants juifs.",
+  "original": "The Nightingale"
  },
  "25730": {
   "duration": "1h45",
   "minutes": 105,
   "director": "Maxence Voiseux",
   "country": "France, Suisse",
-  "at": 1795944485933
+  "at": 1795944485933,
+  "jpAt": 1796351985083,
+  "synopsisFull": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans.",
+  "genre": "Documentaire"
  },
  "25731": {
   "genre": "Et téléfilm de guerre",
@@ -943,7 +1052,9 @@
   ],
   "country": "France, Italie",
   "synopsis": "L'Âge d'or est un film franco-italien réalisé par Bérenger Thouin et sorti en 2026.",
-  "at": 1795944425953
+  "at": 1795944425953,
+  "jpAt": 1796351980753,
+  "synopsisFull": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste."
  },
  "25733": {
   "genre": "Cinéma indépendant",
@@ -956,7 +1067,9 @@
    "Paul Syre",
    "Mark Anthony Williams",
    "Danielle Kennedy"
-  ]
+  ],
+  "jpAt": 1796351979705,
+  "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
  },
  "25734": {
   "at": 1795946162833,
@@ -966,12 +1079,20 @@
    "Nina Meurisse",
    "Sofian Khammes",
    "Maria de Medeiros"
-  ]
+  ],
+  "jpAt": 1796351978648,
+  "synopsisFull": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
+  "genre": "Drame",
+  "country": "France"
  },
  "25735": {
   "at": 1795946162830,
   "director": "Pascal Plisson",
-  "duration": "1h28"
+  "duration": "1h28",
+  "jpAt": 1796351971994,
+  "synopsisFull": "Nichée à 1 600 mètres d’altitude dans le minuscule hameau de La Gurraz (35 habitants), en Haute Tarentaise, se trouve la plus petite école de France : huit élèves, de la maternelle au CM2, un seul lieu de savoir et de vie. Le film s’invite dans la vie de ces enfants, de leur unique enseignante et de leurs familles qui, chaque année, font face à la même question : faute d’un nombre suffisant d’élèves, l’école fermera-t-elle ?",
+  "genre": "Documentaire",
+  "country": "France"
  },
  "25736": {
   "genre": "Documentaire",
@@ -981,6 +1102,9 @@
   "duration": "1h54",
   "cast": [
    "George Michael"
-  ]
+  ],
+  "jpAt": 1796351976413,
+  "synopsisFull": "George Michael était l’une des stars les plus influentes de sa génération ; sa voix et ses talents d’auteur-compositeur ont défini une époque.\nComposé de séquences 35mm redécouvertes totalement inédites, filmé lors de sa performance au Palais Omnisports de Paris Bercy en mai 1988, ce film capture George au sommet de sa puissance créative lors de la tournée de l’album Faith qui a battu tous les records.\nRestauré et remastérisé par des experts, GEORGE MICHAEL : THE FAITH TOUR transforme ce moment culturel emblématique en une expérience cinématographique spectaculaire. Un court métrage original \"Finding Faith\" réalisé par Mary McCartney ouvre le film, utilisant des enregistrements audios et des images récemment découverts datant de l’époque de l’album Faith - 1986–1988, créant une rare et intime « capsule temporelle », offrant un aperçu saisissant de l’état d’esprit de George à ce moment charnière de sa vie.",
+  "country": "Grande-Bretagne"
  }
 }
