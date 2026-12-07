@@ -172,8 +172,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Paper Tiger est un film américain réalisé par James Gray et sorti en 2026.",
-  "at": 1795944545757,
-  "jpAt": 1796351989505,
+  "at": 1796639526062,
+  "jpAt": 1796639840955,
   "synopsisFull": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
  },
  "25437": {
@@ -711,8 +711,9 @@
    "Clara Pacini"
   ],
   "country": "France",
-  "at": 1795944625256,
-  "jpAt": 1796351997118,
+  "synopsis": "Un peu avant minuit est un film dramatique français écrit et réalisé par Nicolas Pariser sorti en 2026.",
+  "at": 1796639586365,
+  "jpAt": 1796639843082,
   "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
  },
  "25661": {
@@ -738,7 +739,13 @@
   "country": "France",
   "synopsis": "Avis de Tempête est un téléfilm franco-belge, écrit par Fabienne Lesieur et Victor Pavy, réalisé par Bruno Garcia et diffusé pour la première fois en Belgique le 18 septembre 2020, en Suisse le 22 septembre 2020 et en France le 26 septembre 2020.",
   "at": 1796464086374,
-  "jpAt": 1796464277556
+  "jpAt": 1796464277556,
+  "director": "Ludovic Bernard",
+  "cast": [
+   "Christian Clavier",
+   "Elsa Zylberstein",
+   "Maxime Gasteuil"
+  ]
  },
  "25664": {
   "genre": "Ou téléfilm biographique",
@@ -856,7 +863,10 @@
   "minutes": 84,
   "country": "Italie",
   "original": "Carlo Acutis. Il giovane santo",
-  "at": 1796549141233
+  "at": 1796549141233,
+  "jpAt": 1796639834430,
+  "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde.",
+  "director": "Luca Salmaso"
  },
  "25711": {
   "genre": "Ou téléfilm biographique",
@@ -898,7 +908,8 @@
   "country": "France, Italie",
   "synopsis": "Roma elastica est une comédie dramatique franco-italienne écrite et réalisée par Bertrand Mandico et sortie en 2026. Le film est présenté en avant-première mondiale au festival de Cannes 2026.",
   "at": 1796035272171,
-  "jpAt": 1796352012472
+  "jpAt": 1796352012472,
+  "duration": "1h47"
  },
  "25714": {
   "at": 1794818418388,
@@ -914,12 +925,24 @@
  "25715": {
   "director": "Louis-Julien Petit",
   "at": 1796035323607,
-  "jpAt": 1796352017954
+  "jpAt": 1796352017954,
+  "cast": [
+   "Anthony Bajon",
+   "Aliocha Schneider",
+   "Alexandra Lamy"
+  ]
  },
  "25716": {
   "at": 1794818420671,
   "jpAt": 1796352023317,
-  "original": "Lords of War"
+  "original": "Lords of War",
+  "director": "Jesse Eisenberg",
+  "duration": "1h45",
+  "cast": [
+   "Julianne Moore",
+   "Paul Giamatti",
+   "Halle Bailey"
+  ]
  },
  "25717": {
   "at": 1794909328859,
@@ -936,8 +959,8 @@
   "director": "Wim Wenders",
   "country": "Allemagne, France",
   "original": "From Inside Out – Die Architektur von Peter Zumthor",
-  "at": 1795944971665,
-  "jpAt": 1796352032775
+  "at": 1796639771318,
+  "jpAt": 1796639844100
  },
  "25719": {
   "at": 1795337893468,
@@ -1034,8 +1057,8 @@
   "minutes": 105,
   "director": "Maxence Voiseux",
   "country": "France, Suisse",
-  "at": 1795944485933,
-  "jpAt": 1796351985083,
+  "at": 1796639467790,
+  "jpAt": 1796639839842,
   "synopsisFull": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans.",
   "genre": "Documentaire"
  },
@@ -1066,8 +1089,8 @@
   ],
   "country": "France, Italie",
   "synopsis": "L'Âge d'or est un film franco-italien réalisé par Bérenger Thouin et sorti en 2026.",
-  "at": 1795944425953,
-  "jpAt": 1796351980753,
+  "at": 1796639465578,
+  "jpAt": 1796639838812,
   "synopsisFull": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste."
  },
  "25733": {
@@ -1086,18 +1109,12 @@
   "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
  },
  "25734": {
-  "at": 1795946162833,
-  "director": "Khalil Cherti",
-  "duration": "1h35",
-  "cast": [
-   "Nina Meurisse",
-   "Sofian Khammes",
-   "Maria de Medeiros"
-  ],
-  "jpAt": 1796351978648,
+  "country": "France",
+  "synopsis": "Ce qui nous mène à toi est un film dramatique français réalisé par Khalil Cherti et sorti en 2026.",
+  "at": 1796639407917,
+  "jpAt": 1796639837686,
   "synopsisFull": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
-  "genre": "Drame",
-  "country": "France"
+  "genre": "Drame"
  },
  "25735": {
   "at": 1795946162830,
@@ -1111,14 +1128,42 @@
  "25736": {
   "genre": "Documentaire",
   "synopsis": "George Michael: The Faith Tour is a 2026 British concert film featuring English singer-songwriter George Michael, directed by Andy Morahan and David Austin. It documents the Paris shows during the European leg of the Faith Tour (1988–1989), Michael's first headlining solo concert tour.",
-  "at": 1795944366172,
-  "director": "Andy Morahan,David Austin",
-  "duration": "1h54",
-  "cast": [
-   "George Michael"
-  ],
-  "jpAt": 1796351976413,
+  "at": 1796639405683,
+  "jpAt": 1796639836671,
   "synopsisFull": "George Michael était l’une des stars les plus influentes de sa génération ; sa voix et ses talents d’auteur-compositeur ont défini une époque.\nComposé de séquences 35mm redécouvertes totalement inédites, filmé lors de sa performance au Palais Omnisports de Paris Bercy en mai 1988, ce film capture George au sommet de sa puissance créative lors de la tournée de l’album Faith qui a battu tous les records.\nRestauré et remastérisé par des experts, GEORGE MICHAEL : THE FAITH TOUR transforme ce moment culturel emblématique en une expérience cinématographique spectaculaire. Un court métrage original \"Finding Faith\" réalisé par Mary McCartney ouvre le film, utilisant des enregistrements audios et des images récemment découverts datant de l’époque de l’album Faith - 1986–1988, créant une rare et intime « capsule temporelle », offrant un aperçu saisissant de l’état d’esprit de George à ce moment charnière de sa vie.",
   "country": "Grande-Bretagne"
+ },
+ "25750": {
+  "genre": "Drame",
+  "duration": "1h31",
+  "minutes": 91,
+  "director": "Rafiki Fariala",
+  "country": "République centrafricaine, République démocratique du Congo",
+  "synopsis": "Congo Boy est un film dramatique initiatique franco-kinocongolo-centrafricain réalisé par Rafiki Fariala, sorti en 2026.",
+  "at": 1796639528581,
+  "jpAt": 1796639841971,
+  "synopsisFull": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
+  "cast": [
+   "Bradley Fiomona",
+   "Dieufera Sana",
+   "Hubert Ngbolo"
+  ]
+ },
+ "25751": {
+  "at": 1796639835549,
+  "jpAt": 1796639835549,
+  "synopsisFull": "Shizuku, 14 ans, est une collégienne passionnée de lecture et de musique.\nUn jour, elle découvre qu’un mystérieux inconnu emprunte systématiquement les mêmes livres qu’elle à la bibliothèque. Intriguée, elle se lance à sa recherche et rencontre Seiji, un jeune luthier en herbe déterminé à réaliser son rêve.\nEntre Tokyo et les collines verdoyantes de la campagne japonaise, leur amitié se transforme en une belle histoire d’amour et de persévérance.",
+  "genre": "Animation",
+  "country": "Japon",
+  "original": "Mimi wo sumaseba",
+  "director": "Yoshifumi Kondo",
+  "duration": "1h50"
+ },
+ "25757": {
+  "at": 1796639845124,
+  "jpAt": 1796639845124,
+  "genre": "Thriller",
+  "country": "Etats-Unis",
+  "original": "Panic Carefully"
  }
 }
