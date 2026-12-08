@@ -6,11 +6,18 @@
   "country": "Etats-Unis"
  },
  "24539": {
-  "at": 1792827079613,
-  "jpAt": 1796352003676,
-  "director": "- Russo (brothers)",
-  "genre": "Comicbook",
-  "country": "Etats-Unis"
+  "genre": "Cinéma de science-fiction",
+  "director": "Joe Russo, Anthony Russo",
+  "cast": [
+   "Chris Hemsworth",
+   "Vanessa Kirby",
+   "Sebastian Stan"
+  ],
+  "country": "États-Unis",
+  "synopsis": "Avengers: Doomsday ou Avengers : Docteur Doom au Québec, est un film américain réalisé par Anthony et Joe Russo et dont la sortie est prévue en 2026.",
+  "at": 1796732592095,
+  "jpAt": 1796732896196,
+  "duration": "2h31"
  },
  "24649": {
   "genre": "Drame",
@@ -517,20 +524,14 @@
   "synopsisFull": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans."
  },
  "25629": {
-  "genre": "Et téléfilm d'action",
   "duration": "1h38",
   "minutes": 98,
-  "cast": [
-   "Liam Neeson",
-   "Marisa Tomei",
-   "Ving Rhames",
-   "Michael Chiklis"
-  ],
-  "country": "États-Unis, Australie",
   "synopsis": "The Mongoose est un film américano-australien réalisé par Mark Vanselow et sorti en 2026. Il met en scène Liam Neeson, Marisa Tomei, Ving Rhames, Marcus Thomas, Maurice Marvel Meredith et Michael Chiklis.",
-  "at": 1796034849687,
-  "jpAt": 1796351973038,
-  "synopsisFull": "Le héros de guerre, Ryan « Fang » Flanagan, est accusé d'un crime qu'il n'a pas commis. N'ayant plus rien à perdre, il entraîne la police dans une course-poursuite à travers le pays, retransmise en direct à la télévision."
+  "at": 1796732404495,
+  "jpAt": 1796732890825,
+  "synopsisFull": "Le héros de guerre, Ryan « Fang » Flanagan, est accusé d'un crime qu'il n'a pas commis. N'ayant plus rien à perdre, il entraîne la police dans une course-poursuite à travers le pays, retransmise en direct à la télévision.",
+  "genre": "Aventure - Action",
+  "country": "Etats-Unis"
  },
  "25631": {
   "at": 1792910697923,
@@ -572,14 +573,8 @@
   "director": "Philippe de Chauveron",
   "country": "France",
   "synopsis": "Un bon patron est une comédie française réalisée par Philippe de Chauveron sortie en 2026. Il s'agit d'un remake du film espagnol El buen patrón de Fernando León de Aranoa sorti en 2021.",
-  "at": 1796034846994,
-  "duration": "1h27",
-  "cast": [
-   "Didier Bourdon",
-   "Catherine Frot",
-   "Jean-François Cayrey"
-  ],
-  "jpAt": 1796351967571,
+  "at": 1796732382745,
+  "jpAt": 1796732889767,
   "synopsisFull": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?",
   "genre": "Comédie"
  },
@@ -674,18 +669,13 @@
   ]
  },
  "25658": {
-  "at": 1796034949359,
   "director": "Mounia Meddour",
-  "duration": "1h26",
-  "cast": [
-   "Lilya Adad",
-   "Camille Razat",
-   "Elsa Zylberstein"
-  ],
-  "jpAt": 1796351984026,
+  "country": "France",
+  "synopsis": "Malika est un film biographique français réalisé par Mounia Meddour et sorti en 2026. Il est inspiré de la vie de la cantatrice française Malika Bellaribi Le Moal.",
+  "at": 1796732468826,
+  "jpAt": 1796732892933,
   "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-  "genre": "Comédie dramatique",
-  "country": "France"
+  "genre": "Comédie dramatique"
  },
  "25659": {
   "genre": "Drame",
@@ -758,8 +748,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Madden est un film américain réalisé par David O. Russell et sorti en 2026. Il s'agit d'un film biographique sur John Madden. Le film s'intéresse à sa carrière à succès en tant qu'entraîneur de football américain ainsi qu'à sa participation au développement du jeu vidéo Madden NFL.",
-  "at": 1796034961409,
-  "jpAt": 1796351986139,
+  "at": 1796732507492,
+  "jpAt": 1796732893983,
   "synopsisFull": "Inspiré de la vie d'une icône américaine adorée de tous, Madden retrace le parcours incroyable de John Madden aux côtés de son meilleur ami et visionnaire Al Davis – d'un partenariat couronné par une victoire au Super Bowl avec les Raiders, à sa consécration en tant que voix la plus emblématique du football américain, jusqu'à la création du jeu vidéo mondialement célèbre Madden NFL."
  },
  "25666": {
@@ -851,10 +841,9 @@
    "Benjamin Voisin"
   ],
   "country": "France",
-  "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et sorti en 2026.",
-  "at": 1796035022523,
-  "duration": "1h37",
-  "jpAt": 1796351991603,
+  "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et sorti en 2026. Premier long métrage du réalisateur, il est présenté en avant-première au festival Chéries-Chéris.",
+  "at": 1796732530079,
+  "jpAt": 1796732895145,
   "synopsisFull": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. Entraîné depuis toujours par son père, ils rêvent ensemble de décrocher leur premier grand titre à Paris. L’arrivée d’un nouveau rival va bouleverser ses certitudes. Sacha devra faire face à un autre défi : l’amour. Un adversaire inattendu, aussi puissant que redoutable."
  },
  "25708": {
@@ -1047,8 +1036,9 @@
   "director": "Christine Edzard",
   "country": "Royaume-Uni",
   "synopsis": "The Nightingale is a 1981 film directed by Christine Edzard and produced by Richard B. Goodwin at Sands Films Studios in London. The film features Richard Goolden, Mandy Carlin and John Dalby.",
-  "at": 1796035509098,
-  "jpAt": 1796352030685,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/a/aa/Poster_for_Nightingale_Film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "at": 1796732826292,
+  "jpAt": 1796732898309,
   "synopsisFull": "Vianne et Isabelle, deux soeurs fraîchement majeures, voient leur quoditien bouleversé avec l'entrée en guerre de la France contre le régime nazi. Sous l'occupation allemande, elles rentrent dans un réseau de résistantes qui, avec des aviateurs alliés, cachent des enfants juifs.",
   "original": "The Nightingale"
  },
@@ -1096,16 +1086,8 @@
  "25733": {
   "genre": "Cinéma indépendant",
   "country": "États-Unis",
-  "synopsis": "Infirmary is a 2026 American independent found-footage psychological horror film directed by Nicholas Pineda in his film directorial debut, and co-written by Pineda and Katy Krauland.",
-  "at": 1795944423921,
-  "director": "Nicholas Pineda",
-  "duration": "1h27",
-  "cast": [
-   "Paul Syre",
-   "Mark Anthony Williams",
-   "Danielle Kennedy"
-  ],
-  "jpAt": 1796351979705,
+  "at": 1796732428778,
+  "jpAt": 1796732891872,
   "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
  },
  "25734": {
@@ -1114,7 +1096,14 @@
   "at": 1796639407917,
   "jpAt": 1796639837686,
   "synopsisFull": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
-  "genre": "Drame"
+  "genre": "Drame",
+  "director": "Khalil Cherti",
+  "duration": "1h35",
+  "cast": [
+   "Nina Meurisse",
+   "Sofian Khammes",
+   "Maria de Medeiros"
+  ]
  },
  "25735": {
   "at": 1795946162830,
@@ -1131,7 +1120,12 @@
   "at": 1796639405683,
   "jpAt": 1796639836671,
   "synopsisFull": "George Michael était l’une des stars les plus influentes de sa génération ; sa voix et ses talents d’auteur-compositeur ont défini une époque.\nComposé de séquences 35mm redécouvertes totalement inédites, filmé lors de sa performance au Palais Omnisports de Paris Bercy en mai 1988, ce film capture George au sommet de sa puissance créative lors de la tournée de l’album Faith qui a battu tous les records.\nRestauré et remastérisé par des experts, GEORGE MICHAEL : THE FAITH TOUR transforme ce moment culturel emblématique en une expérience cinématographique spectaculaire. Un court métrage original \"Finding Faith\" réalisé par Mary McCartney ouvre le film, utilisant des enregistrements audios et des images récemment découverts datant de l’époque de l’album Faith - 1986–1988, créant une rare et intime « capsule temporelle », offrant un aperçu saisissant de l’état d’esprit de George à ce moment charnière de sa vie.",
-  "country": "Grande-Bretagne"
+  "country": "Grande-Bretagne",
+  "director": "Andy Morahan,David Austin",
+  "duration": "1h54",
+  "cast": [
+   "George Michael"
+  ]
  },
  "25750": {
   "genre": "Drame",
@@ -1165,5 +1159,23 @@
   "genre": "Thriller",
   "country": "Etats-Unis",
   "original": "Panic Carefully"
+ },
+ "25758": {
+  "genre": "Drame",
+  "duration": "1h43",
+  "minutes": 103,
+  "cast": [
+   "Louis Garrel",
+   "Jasmine Trinca",
+   "Angela Finocchiaro",
+   "Hippolyte Girardot"
+  ],
+  "country": "Italie, France",
+  "original": "Succederà questa notte",
+  "synopsis": "Les Cœurs affamés est une comédie dramatique et romantique franco-hispano-italienne réalisée par Nanni Moretti et sortie en 2026.",
+  "at": 1796732703780,
+  "jpAt": 1796732897250,
+  "synopsisFull": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.\nMatteo n’arrive pas à oublier cette brève et improbable rencontre.\nPendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.\nJusqu’au jour où le destin les réunit à nouveau…",
+  "director": "Nanni Moretti"
  }
 }
