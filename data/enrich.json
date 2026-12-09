@@ -114,10 +114,8 @@
    "Leïla Bekhti"
   ],
   "country": "France, Italie",
-  "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et dont la sortie est prévue en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
-  "at": 1796035085370,
-  "duration": "2h12",
-  "jpAt": 1796352000370,
+  "at": 1796823324271,
+  "jpAt": 1796823615425,
   "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
  },
  "25301": {
@@ -155,8 +153,9 @@
    "Milo Quifes"
   ],
   "country": "Espagne, France",
-  "at": 1796148324997,
-  "jpAt": 1796352004852,
+  "synopsis": "La bola negra est un film dramatique espagnol réalisé par Los Javis, sorti en 2026.",
+  "at": 1796823366341,
+  "jpAt": 1796823616606,
   "synopsisFull": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
  },
  "25410": {
@@ -472,7 +471,8 @@
   "synopsis": "Behemoth! est un drame américain écrit et réalisé par Tony Gilroy, sorti en 2026. Il met en scène Pedro Pascal, Olivia Wilde, Eva Victor et Will Arnett.",
   "at": 1796463905901,
   "jpAt": 1796464274370,
-  "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
+  "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais.",
+  "duration": "2h07"
  },
  "25615": {
   "genre": "Ou téléfilm biographique",
@@ -484,12 +484,9 @@
    "Anna Madeley"
   ],
   "country": "Pologne, Allemagne",
-  "synopsis": "1949 est un film biographique germano-italo-franco-polonais réalisé par Paweł Pawlikowski et sorti en 2026. Le film est en compétition officielle lors du festival de Cannes 2026 et son réalisateur remporte le prix de la mise en scène.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/Fatherland_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1793432402875,
-  "jpAt": 1793432597868,
-  "synopsisFull": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide.",
-  "original": "Vaterland"
+  "synopsis": "Fatherland ou La Patrie au Québec, est un film biographique germano-italo-franco-polonais réalisé par Paweł Pawlikowski.",
+  "at": 1796823303990,
+  "duration": "1h22"
  },
  "25622": {
   "genre": "Drame",
@@ -666,7 +663,8 @@
    "David Harbour",
    "Kristen Bell",
    "Jared Harris"
-  ]
+  ],
+  "duration": "1h50"
  },
  "25658": {
   "director": "Mounia Meddour",
@@ -675,7 +673,13 @@
   "at": 1796732468826,
   "jpAt": 1796732892933,
   "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-  "genre": "Comédie dramatique"
+  "genre": "Comédie dramatique",
+  "duration": "1h26",
+  "cast": [
+   "Lilya Adad",
+   "Camille Razat",
+   "Elsa Zylberstein"
+  ]
  },
  "25659": {
   "genre": "Drame",
@@ -686,9 +690,8 @@
   ],
   "country": "France",
   "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
-  "at": 1796148181443,
-  "duration": "1h42",
-  "jpAt": 1796351990556,
+  "at": 1796823245292,
+  "jpAt": 1796823614352,
   "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
  },
  "25660": {
@@ -704,7 +707,8 @@
   "synopsis": "Un peu avant minuit est un film dramatique français écrit et réalisé par Nicolas Pariser sorti en 2026.",
   "at": 1796639586365,
   "jpAt": 1796639843082,
-  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
+  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?",
+  "duration": "1h50"
  },
  "25661": {
   "genre": "Comédie dramatique",
@@ -735,7 +739,8 @@
    "Christian Clavier",
    "Elsa Zylberstein",
    "Maxime Gasteuil"
-  ]
+  ],
+  "duration": "1h31"
  },
  "25664": {
   "genre": "Ou téléfilm biographique",
@@ -844,7 +849,8 @@
   "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et sorti en 2026. Premier long métrage du réalisateur, il est présenté en avant-première au festival Chéries-Chéris.",
   "at": 1796732530079,
   "jpAt": 1796732895145,
-  "synopsisFull": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. Entraîné depuis toujours par son père, ils rêvent ensemble de décrocher leur premier grand titre à Paris. L’arrivée d’un nouveau rival va bouleverser ses certitudes. Sacha devra faire face à un autre défi : l’amour. Un adversaire inattendu, aussi puissant que redoutable."
+  "synopsisFull": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. Entraîné depuis toujours par son père, ils rêvent ensemble de décrocher leur premier grand titre à Paris. L’arrivée d’un nouveau rival va bouleverser ses certitudes. Sacha devra faire face à un autre défi : l’amour. Un adversaire inattendu, aussi puissant que redoutable.",
+  "duration": "1h37"
  },
  "25708": {
   "genre": "Documentaire",
@@ -913,13 +919,8 @@
  },
  "25715": {
   "director": "Louis-Julien Petit",
-  "at": 1796035323607,
-  "jpAt": 1796352017954,
-  "cast": [
-   "Anthony Bajon",
-   "Aliocha Schneider",
-   "Alexandra Lamy"
-  ]
+  "at": 1796823487344,
+  "jpAt": 1796823617682
  },
  "25716": {
   "at": 1794818420671,
@@ -1088,7 +1089,14 @@
   "country": "États-Unis",
   "at": 1796732428778,
   "jpAt": 1796732891872,
-  "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
+  "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs.",
+  "director": "Nicholas Pineda",
+  "duration": "1h27",
+  "cast": [
+   "Paul Syre",
+   "Mark Anthony Williams",
+   "Danielle Kennedy"
+  ]
  },
  "25734": {
   "country": "France",
