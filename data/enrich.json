@@ -123,7 +123,9 @@
   "jpAt": 1796352011424,
   "genre": "Aventure - Action",
   "country": "Etats-Unis",
-  "original": "Jumanji: Open World"
+  "original": "Jumanji: Open World",
+  "director": "Jake Kasdan",
+  "duration": "2h01"
  },
  "25336": {
   "genre": "Comédie",
@@ -183,11 +185,19 @@
   "synopsisFull": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
  },
  "25437": {
-  "at": 1792827086040,
-  "jpAt": 1796352019010,
-  "genre": "Horreur",
-  "country": "Etats-Unis",
-  "original": "Werwulf"
+  "genre": "Loup-garou",
+  "director": "Robert Eggers",
+  "cast": [
+   "Aaron Taylor-Johnson",
+   "Lily-Rose Depp",
+   "Willem Dafoe",
+   "Ralph Ineson"
+  ],
+  "country": "Royaume-Uni, États-Unis",
+  "original": "Werwulf",
+  "synopsis": "Werwulf : La Bête maudite est un film américano-britannique réalisé par Robert Eggers et dont la sortie est prévue en 2026.",
+  "at": 1796918527014,
+  "jpAt": 1796918717172
  },
  "25454": {
   "genre": "Drame",
@@ -314,14 +324,8 @@
   "genre": "Drame",
   "director": "Carlos Reygadas",
   "synopsis": "Heil Jupiter! is a 2026 drama film written and directed by Carlos Reygadas. A co-production of Mexico, Poland, Norway, Portugal, Sweden, Switzerland, and the United States, it stars newcomers Neli de la Rosa, Alexis Sánchez Alonso, Flor de León, Alexis Said Villa de León, Morgan Krantz, and Mónica Calle.",
-  "at": 1796034910614,
-  "duration": "1h27",
-  "cast": [
-   "Denis Ménochet",
-   "André Dussollier",
-   "Reda Kateb"
-  ],
-  "jpAt": 1796351982977,
+  "at": 1796918287380,
+  "jpAt": 1796918713088,
   "synopsisFull": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
   "country": "France"
  },
@@ -351,10 +355,9 @@
   ],
   "country": "France",
   "synopsis": "Camembert est une comédie française écrite et réalisée par Matthieu Rumani et Nicolas Slomka, sortie en 2026.",
-  "at": 1796253610878,
-  "jpAt": 1796351981917,
-  "synopsisFull": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…",
-  "duration": "1h31"
+  "at": 1796918285274,
+  "jpAt": 1796918711981,
+  "synopsisFull": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
  },
  "25556": {
   "director": "Cédric Kahn",
@@ -692,7 +695,8 @@
   "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
   "at": 1796823245292,
   "jpAt": 1796823614352,
-  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
+  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
+  "duration": "1h42"
  },
  "25660": {
   "genre": "Drame",
@@ -720,9 +724,9 @@
   ],
   "country": "France",
   "synopsis": "Mariage au goût d'orange est un film français réalisé par Christophe Honoré et sorti en 2026.",
-  "at": 1796148282517,
-  "duration": "1h55",
-  "jpAt": 1796352002619
+  "at": 1796918347544,
+  "jpAt": 1796918714110,
+  "synopsisFull": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
  },
  "25662": {
   "at": 1793954614031,
@@ -833,8 +837,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Club Kid est un film américain écrit et réalisé par Jordan Firstman, sorti en 2026.",
-  "at": 1796253585716,
-  "jpAt": 1796351970946
+  "at": 1796918223683,
+  "jpAt": 1796918710876
  },
  "25705": {
   "genre": "Drame",
@@ -888,8 +892,8 @@
   ],
   "country": "Canada",
   "synopsis": "Rédemptions est un film québécois écrit et réalisé par Luc Picard, sorti en 2026.",
-  "at": 1796035209105,
-  "jpAt": 1796352005906
+  "at": 1796918405999,
+  "jpAt": 1796918715123
  },
  "25713": {
   "genre": "Comédie dramatique",
@@ -902,9 +906,8 @@
   ],
   "country": "France, Italie",
   "synopsis": "Roma elastica est une comédie dramatique franco-italienne écrite et réalisée par Bertrand Mandico et sortie en 2026. Le film est présenté en avant-première mondiale au festival de Cannes 2026.",
-  "at": 1796035272171,
-  "jpAt": 1796352012472,
-  "duration": "1h47"
+  "at": 1796918504499,
+  "jpAt": 1796918716145
  },
  "25714": {
   "at": 1794818418388,
@@ -920,7 +923,12 @@
  "25715": {
   "director": "Louis-Julien Petit",
   "at": 1796823487344,
-  "jpAt": 1796823617682
+  "jpAt": 1796823617682,
+  "cast": [
+   "Anthony Bajon",
+   "Aliocha Schneider",
+   "Alexandra Lamy"
+  ]
  },
  "25716": {
   "at": 1794818420671,
@@ -1001,9 +1009,8 @@
   ],
   "country": "France, Espagne",
   "synopsis": "Bunker est un film franco-espagnol réalisé par Florian Zeller et sorti en 2026.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/a/a1/Bunker_2026_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1796254022972,
-  "jpAt": 1796352025416,
+  "at": 1796918589583,
+  "jpAt": 1796918718186,
   "synopsisFull": "Un architecte de renom se voit proposer de concevoir, dans le plus grand secret, un bunker de survie pour un milliardaire convaincu que la fin du monde est proche. Tandis qu’il se laisse séduire par ce projet moralement ambigu, son épouse commence à remettre en question leur mariage. Après 17 ans de vie commune, ont-ils encore les mêmes ..."
  },
  "25725": {
