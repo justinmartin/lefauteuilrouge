@@ -88,8 +88,8 @@
   ],
   "country": "Royaume-Uni, États-Unis",
   "synopsis": "Wild Horse Nine ou Cheval sauvage numéro neuf au Québec est un film américano-britanniquo-chilien réalisé par Martin McDonagh et sorti en 2026. Il met en scène John Malkovich, Sam Rockwell, Steve Buscemi, Parker Posey et Tom Waits.",
-  "at": 1796549139128,
-  "jpAt": 1796549472634,
+  "at": 1797173920340,
+  "jpAt": 1797174433640,
   "synopsisFull": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
  },
  "25294": {
@@ -388,7 +388,13 @@
   "synopsis": "Demain je tombe amoureux est un film franco-belge réalisé par Martin Provost et sorti en 2026.",
   "at": 1797091389015,
   "jpAt": 1797091864997,
-  "synopsisFull": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
+  "synopsisFull": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer.",
+  "duration": "1h47",
+  "cast": [
+   "Fabrice Luchini",
+   "Emmanuelle Devos",
+   "Chiara Mastroianni"
+  ]
  },
  "25559": {
   "genre": "Comédie dramatique",
@@ -461,8 +467,9 @@
   ],
   "country": "Belgique",
   "synopsis": "Le Faux Soir est un film belgo-français réalisé par Michaël R. Roskam et sorti en 2026.",
-  "at": 1796549346963,
-  "jpAt": 1796549474708,
+  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Le_Faux_Soir_%282026%29_cast_B.jpg/500px-Le_Faux_Soir_%282026%29_cast_B.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "at": 1797174187079,
+  "jpAt": 1797174436880,
   "synopsisFull": "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d’articles ridiculisant l’occupant. Ceci est la folle aventure et l’histoire vraie du faux numéro d’un vrai journal…"
  },
  "25573": {
@@ -478,7 +485,8 @@
   "synopsis": "Behemoth! ou Béhémoth ! au Québec, est un drame américain écrit et réalisé par Tony Gilroy, sorti en 2026. Il met en scène Pedro Pascal, Olivia Wilde, Eva Victor et Will Arnett.",
   "at": 1797091449540,
   "jpAt": 1797091866263,
-  "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
+  "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais.",
+  "duration": "2h07"
  },
  "25615": {
   "genre": "Ou téléfilm biographique",
@@ -522,8 +530,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "You Can See Everything est un film documentaire américain réalisé par Nathan Fielder et Lance Oppenheim et sorti en 2026.",
-  "at": 1796549286898,
-  "jpAt": 1796549473665,
+  "at": 1797174127707,
+  "jpAt": 1797174435804,
   "synopsisFull": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans."
  },
  "25629": {
@@ -666,18 +674,18 @@
   "synopsisFull": "Harry est le dernier pickpocket de New York.\nAlors que l'argent liquide se fait rare, il continue d'exercer son art en toute discrétion.\nUn jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…"
  },
  "25657": {
-  "at": 1796351507225,
-  "jpAt": 1797009231527,
-  "synopsisFull": "En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire qui terrorise les commerçants du centre commercial Silver Bell.\nMais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël",
-  "genre": "Aventure - Action",
-  "country": "Etats-Unis",
+  "genre": "Comédie d'action",
   "director": "Tommy Wirkola",
   "cast": [
-   "David Harbour",
+   "Daniela Melchior",
    "Kristen Bell",
    "Jared Harris"
   ],
-  "duration": "1h50"
+  "country": "États-Unis",
+  "synopsis": "Violent Night 2 est un film américain réalisé par Tommy Wirkola et sorti en 2026. Il s'agit de la suite de Violent Night, du même réalisateur, sorti en 2022.",
+  "at": 1797174008109,
+  "jpAt": 1797174434725,
+  "synopsisFull": "En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire qui terrorise les commerçants du centre commercial Silver Bell.\nMais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël"
  },
  "25658": {
   "director": "Mounia Meddour",
@@ -741,7 +749,9 @@
  "25662": {
   "at": 1793954614031,
   "jpAt": 1797009236419,
-  "original": "The Angry Birds Movie 3"
+  "original": "The Angry Birds Movie 3",
+  "director": "John Rice",
+  "duration": "1h38"
  },
  "25663": {
   "country": "France",
@@ -826,8 +836,18 @@
   "synopsisFull": "Alors qu'elle se promène avec son père dans le Golden Gate Park de San Francisco, Josephine, huit ans, est témoin d'une agression sexuelle. Incapable de mettre des mots sur ce qu'elle a vu, elle est pourtant la seule personne dont le témoignage pourrait permettre d’inculper l’agresseur..."
  },
  "25676": {
-  "at": 1796549464988,
-  "jpAt": 1796549475741
+  "genre": "Comédie",
+  "director": "Émile Gaudreault",
+  "cast": [
+   "Lambert Wilson",
+   "Suzanne Jouannet",
+   "Thierry Lhermitte",
+   "Anne Consigny"
+  ],
+  "country": "Canada, France",
+  "synopsis": "Maudits Français est un film franco-québécois réalisé par Émile Gaudreault et dont la sortie est prévue en 2027. Il est coscénarisée avec Guy Laurent.",
+  "at": 1797174308735,
+  "jpAt": 1797174437967
  },
  "25677": {
   "at": 1794214108710,
@@ -867,15 +887,10 @@
   "duration": "1h37"
  },
  "25708": {
-  "genre": "Documentaire",
   "duration": "1h24",
   "minutes": 84,
-  "country": "Italie",
   "original": "Carlo Acutis. Il giovane santo",
-  "at": 1796549141233,
-  "jpAt": 1796639834430,
-  "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde.",
-  "director": "Luca Salmaso"
+  "at": 1797173940417
  },
  "25711": {
   "genre": "Ou téléfilm biographique",
@@ -995,7 +1010,14 @@
   "jpAt": 1797009245861,
   "synopsisFull": "Adam est somnambule : dès qu’il s’endort, il change totalement de personnalité… et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n’ a aucun souvenir de ce qui s’est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison.",
   "genre": "Comédie",
-  "country": "France"
+  "country": "France",
+  "director": "Tarek Boudali",
+  "duration": "1h32",
+  "cast": [
+   "Tarek Boudali",
+   "Alice David",
+   "Philippe Lacheau"
+  ]
  },
  "25723": {
   "genre": "Comédie",
@@ -1202,5 +1224,22 @@
   "jpAt": 1796732897250,
   "synopsisFull": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.\nMatteo n’arrive pas à oublier cette brève et improbable rencontre.\nPendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.\nJusqu’au jour où le destin les réunit à nouveau…",
   "director": "Nanni Moretti"
+ },
+ "25759": {
+  "at": 1797174440142,
+  "jpAt": 1797174440142,
+  "synopsisFull": "Troisième volet des aventures de l'homme-araignée dans le multivers.",
+  "genre": "Animation",
+  "country": "Etats-Unis"
+ },
+ "25761": {
+  "at": 1797174441228,
+  "jpAt": 1797174441228,
+  "synopsisFull": "La jeunesse de John Rambo."
+ },
+ "25762": {
+  "at": 1797174439053,
+  "jpAt": 1797174439053,
+  "country": "Etats-Unis"
  }
 }
