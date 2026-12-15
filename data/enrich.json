@@ -6,18 +6,13 @@
   "country": "Etats-Unis"
  },
  "24539": {
-  "genre": "Cinéma de science-fiction",
-  "director": "Joe Russo, Anthony Russo",
-  "cast": [
-   "Chris Hemsworth",
-   "Vanessa Kirby",
-   "Sebastian Stan"
-  ],
-  "country": "États-Unis",
-  "synopsis": "Avengers: Doomsday ou Avengers : Docteur Doom au Québec, est un film américain réalisé par Anthony et Joe Russo et dont la sortie est prévue en 2026.",
-  "at": 1796732592095,
-  "jpAt": 1796732896196,
-  "duration": "2h31"
+  "synopsis": "Avengers: Doomsday ou Avengers : Docteur Doom au Québec, est un film américain réalisé par Anthony et Joe Russo et sorti en 2026.",
+  "at": 1797368123921,
+  "jpAt": 1797368418690,
+  "synopsisFull": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent.",
+  "director": "- Russo (brothers)",
+  "genre": "Comicbook",
+  "country": "Etats-Unis"
  },
  "24649": {
   "genre": "Drame",
@@ -372,7 +367,13 @@
   "at": 1797265170258,
   "jpAt": 1797265692568,
   "synopsisFull": "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André…tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser.",
-  "genre": "Drame"
+  "genre": "Drame",
+  "duration": "1h44",
+  "cast": [
+   "Zoé Monpart",
+   "Malou Khebizi",
+   "Kenji Peyran"
+  ]
  },
  "25557": {
   "genre": "Comédie",
@@ -528,14 +529,20 @@
   "synopsisFull": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans."
  },
  "25629": {
+  "genre": "Et téléfilm d'action",
   "duration": "1h38",
   "minutes": 98,
+  "cast": [
+   "Liam Neeson",
+   "Marisa Tomei",
+   "Ving Rhames",
+   "Michael Chiklis"
+  ],
+  "country": "États-Unis, Australie",
   "synopsis": "The Mongoose est un film américano-australien réalisé par Mark Vanselow et sorti en 2026. Il met en scène Liam Neeson, Marisa Tomei, Ving Rhames, Marcus Thomas, Maurice Marvel Meredith et Michael Chiklis.",
-  "at": 1796732404495,
-  "jpAt": 1796732890825,
-  "synopsisFull": "Le héros de guerre, Ryan « Fang » Flanagan, est accusé d'un crime qu'il n'a pas commis. N'ayant plus rien à perdre, il entraîne la police dans une course-poursuite à travers le pays, retransmise en direct à la télévision.",
-  "genre": "Aventure - Action",
-  "country": "Etats-Unis"
+  "at": 1797367922979,
+  "jpAt": 1797368412545,
+  "synopsisFull": "Le héros de guerre, Ryan « Fang » Flanagan, est accusé d'un crime qu'il n'a pas commis. N'ayant plus rien à perdre, il entraîne la police dans une course-poursuite à travers le pays, retransmise en direct à la télévision."
  },
  "25631": {
   "at": 1792910697923,
@@ -578,8 +585,8 @@
   "director": "Philippe de Chauveron",
   "country": "France",
   "synopsis": "Un bon patron est une comédie française réalisée par Philippe de Chauveron sortie en 2026. Il s'agit d'un remake du film espagnol El buen patrón de Fernando León de Aranoa sorti en 2021.",
-  "at": 1796732382745,
-  "jpAt": 1796732889767,
+  "at": 1797367913961,
+  "jpAt": 1797368411514,
   "synopsisFull": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?",
   "genre": "Comédie"
  },
@@ -686,7 +693,7 @@
   "country": "France",
   "synopsis": "Malika est un film biographique français réalisé par Mounia Meddour et sorti en 2026. Il est inspiré de la vie de la cantatrice française Malika Bellaribi Le Moal.",
   "at": 1796732468826,
-  "jpAt": 1796732892933,
+  "jpAt": 1797368415626,
   "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
   "genre": "Comédie dramatique",
   "duration": "1h26",
@@ -723,7 +730,8 @@
   "synopsis": "Un peu avant minuit est un film dramatique français écrit et réalisé par Nicolas Pariser sorti en 2026.",
   "at": 1797265322348,
   "jpAt": 1797265698941,
-  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
+  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?",
+  "duration": "1h50"
  },
  "25661": {
   "genre": "Comédie dramatique",
@@ -764,8 +772,9 @@
   ],
   "country": "États-Unis",
   "synopsis": "Madden est un film américain réalisé par David O. Russell et sorti en 2026. Il s'agit d'un film biographique sur John Madden. Le film s'intéresse à sa carrière à succès en tant qu'entraîneur de football américain ainsi qu'à sa participation au développement du jeu vidéo Madden NFL.",
-  "at": 1796732507492,
-  "jpAt": 1796732893983,
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f3/Madden_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "at": 1797368042746,
+  "jpAt": 1797368416644,
   "synopsisFull": "Inspiré de la vie d'une icône américaine adorée de tous, Madden retrace le parcours incroyable de John Madden aux côtés de son meilleur ami et visionnaire Al Davis – d'un partenariat couronné par une victoire au Super Bowl avec les Raiders, à sa consécration en tant que voix la plus emblématique du football américain, jusqu'à la création du jeu vidéo mondialement célèbre Madden NFL."
  },
  "25666": {
@@ -869,7 +878,7 @@
   "country": "France",
   "synopsis": "Forty Love est un film français réalisé par Pierre-Ange Carlotti et sorti en 2026. Premier long métrage du réalisateur, il est présenté en avant-première au festival Chéries-Chéris.",
   "at": 1796732530079,
-  "jpAt": 1796732895145,
+  "jpAt": 1797368417674,
   "synopsisFull": "Sacha Gallo a 21 ans et ne sait faire qu’une chose : jouer au tennis. Entraîné depuis toujours par son père, ils rêvent ensemble de décrocher leur premier grand titre à Paris. L’arrivée d’un nouveau rival va bouleverser ses certitudes. Sacha devra faire face à un autre défi : l’amour. Un adversaire inattendu, aussi puissant que redoutable.",
   "duration": "1h37"
  },
@@ -881,7 +890,8 @@
   "jpAt": 1797265690485,
   "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde.",
   "genre": "Documentaire",
-  "country": "Italie"
+  "country": "Italie",
+  "director": "Luca Salmaso"
  },
  "25711": {
   "genre": "Ou téléfilm biographique",
@@ -1069,7 +1079,7 @@
   "synopsis": "The Nightingale is a 1981 film directed by Christine Edzard and produced by Richard B. Goodwin at Sands Films Studios in London. The film features Richard Goolden, Mandy Carlin and John Dalby.",
   "poster": "https://upload.wikimedia.org/wikipedia/en/a/aa/Poster_for_Nightingale_Film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "at": 1796732826292,
-  "jpAt": 1796732898309,
+  "jpAt": 1797368420735,
   "synopsisFull": "Vianne et Isabelle, deux soeurs fraîchement majeures, voient leur quoditien bouleversé avec l'entrée en guerre de la France contre le régime nazi. Sous l'occupation allemande, elles rentrent dans un réseau de résistantes qui, avec des aviateurs alliés, cachent des enfants juifs.",
   "original": "The Nightingale"
  },
@@ -1117,31 +1127,18 @@
  "25733": {
   "genre": "Cinéma indépendant",
   "country": "États-Unis",
-  "at": 1796732428778,
-  "jpAt": 1796732891872,
-  "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs.",
-  "director": "Nicholas Pineda",
-  "duration": "1h27",
-  "cast": [
-   "Paul Syre",
-   "Mark Anthony Williams",
-   "Danielle Kennedy"
-  ]
+  "synopsis": "Infirmary is a 2026 American independent found-footage psychological horror film directed by Nicholas Pineda in his film directorial debut, and co-written by Pineda and Katy Krauland.",
+  "at": 1797367984659,
+  "jpAt": 1797368414594,
+  "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
  },
  "25734": {
   "country": "France",
   "synopsis": "Ce qui nous mène à toi est un film dramatique français réalisé par Khalil Cherti et sorti en 2026.",
-  "at": 1796639407917,
-  "jpAt": 1797265693622,
+  "at": 1797367982435,
+  "jpAt": 1797368413566,
   "synopsisFull": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
-  "genre": "Drame",
-  "director": "Khalil Cherti",
-  "duration": "1h35",
-  "cast": [
-   "Nina Meurisse",
-   "Sofian Khammes",
-   "Maria de Medeiros"
-  ]
+  "genre": "Drame"
  },
  "25735": {
   "at": 1795946162830,
@@ -1169,7 +1166,12 @@
   "synopsis": "Congo Boy est un film dramatique initiatique franco-kinocongolo-centrafricain réalisé par Rafiki Fariala, sorti en 2026.",
   "at": 1797265273195,
   "jpAt": 1797265697900,
-  "synopsisFull": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
+  "synopsisFull": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
+  "cast": [
+   "Bradley Fiomona",
+   "Dieufera Sana",
+   "Hubert Ngbolo"
+  ]
  },
  "25751": {
   "at": 1796639835549,
@@ -1202,7 +1204,7 @@
   "original": "Succederà questa notte",
   "synopsis": "Les Cœurs affamés est une comédie dramatique et romantique franco-hispano-italienne réalisée par Nanni Moretti et sortie en 2026.",
   "at": 1796732703780,
-  "jpAt": 1796732897250,
+  "jpAt": 1797368419705,
   "synopsisFull": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.\nMatteo n’arrive pas à oublier cette brève et improbable rencontre.\nPendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.\nJusqu’au jour où le destin les réunit à nouveau…",
   "director": "Nanni Moretti"
  },
