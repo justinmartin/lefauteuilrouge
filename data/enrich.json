@@ -109,10 +109,10 @@
    "Leïla Bekhti"
   ],
   "country": "France, Italie",
-  "at": 1796823324271,
-  "jpAt": 1796823615425,
-  "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
-  "duration": "2h18"
+  "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et sorti en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
+  "at": 1797493510075,
+  "jpAt": 1797493871487,
+  "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
  },
  "25301": {
   "at": 1792827082367,
@@ -152,8 +152,8 @@
   ],
   "country": "Espagne, France",
   "synopsis": "La bola negra est un film dramatique espagnol réalisé par Los Javis, sorti en 2026.",
-  "at": 1796823366341,
-  "jpAt": 1796823616606,
+  "at": 1797493570999,
+  "jpAt": 1797493872631,
   "synopsisFull": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
  },
  "25410": {
@@ -697,7 +697,13 @@
   "at": 1797425523802,
   "jpAt": 1797425948722,
   "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-  "genre": "Comédie dramatique"
+  "genre": "Comédie dramatique",
+  "duration": "1h26",
+  "cast": [
+   "Lilya Adad",
+   "Camille Razat",
+   "Elsa Zylberstein"
+  ]
  },
  "25659": {
   "genre": "Drame",
@@ -707,11 +713,9 @@
    "Vincent Lindon"
   ],
   "country": "France",
-  "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
-  "at": 1796823245292,
-  "jpAt": 1796823614352,
-  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
-  "duration": "1h42"
+  "at": 1797493467910,
+  "jpAt": 1797493870272,
+  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
  },
  "25660": {
   "genre": "Drame",
@@ -948,7 +952,7 @@
  "25715": {
   "director": "Louis-Julien Petit",
   "at": 1796823487344,
-  "jpAt": 1796823617682,
+  "jpAt": 1797493873765,
   "cast": [
    "Anthony Bajon",
    "Aliocha Schneider",
