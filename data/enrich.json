@@ -83,8 +83,8 @@
   ],
   "country": "Royaume-Uni, États-Unis",
   "synopsis": "Wild Horse Nine ou Cheval sauvage numéro neuf au Québec est un film américano-britanniquo-chilien réalisé par Martin McDonagh et sorti en 2026. Il met en scène John Malkovich, Sam Rockwell, Steve Buscemi, Parker Posey et Tom Waits.",
-  "at": 1797173920340,
-  "jpAt": 1797174433640,
+  "at": 1797839298961,
+  "jpAt": 1797839893619,
   "synopsisFull": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
  },
  "25294": {
@@ -381,7 +381,13 @@
   "synopsis": "Demain je tombe amoureux est un film franco-belge réalisé par Martin Provost et sorti en 2026.",
   "at": 1797750186704,
   "jpAt": 1797750726058,
-  "synopsisFull": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
+  "synopsisFull": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer.",
+  "duration": "1h47",
+  "cast": [
+   "Fabrice Luchini",
+   "Emmanuelle Devos",
+   "Chiara Mastroianni"
+  ]
  },
  "25559": {
   "genre": "Comédie dramatique",
@@ -453,9 +459,8 @@
   ],
   "country": "Belgique",
   "synopsis": "Le Faux Soir est un film belgo-français réalisé par Michaël R. Roskam et sorti en 2026.",
-  "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Le_Faux_Soir_%282026%29_cast_B.jpg/500px-Le_Faux_Soir_%282026%29_cast_B.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "at": 1797174187079,
-  "jpAt": 1797174436880,
+  "at": 1797839589888,
+  "jpAt": 1797839898332,
   "synopsisFull": "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d’articles ridiculisant l’occupant. Ceci est la folle aventure et l’histoire vraie du faux numéro d’un vrai journal…"
  },
  "25573": {
@@ -470,7 +475,8 @@
   "synopsis": "Behemoth! ou Béhémoth ! au Québec, est un drame américain écrit et réalisé par Tony Gilroy, sorti en 2026. Il met en scène Pedro Pascal, Olivia Wilde, Eva Victor et Will Arnett.",
   "at": 1797750248250,
   "jpAt": 1797750729251,
-  "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
+  "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais.",
+  "duration": "2h07"
  },
  "25615": {
   "genre": "Ou téléfilm biographique",
@@ -515,7 +521,7 @@
   "country": "États-Unis",
   "synopsis": "You Can See Everything est un film documentaire américain réalisé par Nathan Fielder et Lance Oppenheim et sorti en 2026.",
   "at": 1797174127707,
-  "jpAt": 1797174435804,
+  "jpAt": 1797839897190,
   "synopsisFull": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans."
  },
  "25629": {
@@ -664,6 +670,8 @@
  },
  "25657": {
   "genre": "Comédie d'action",
+  "duration": "1h50",
+  "minutes": 110,
   "director": "Tommy Wirkola",
   "cast": [
    "Daniela Melchior",
@@ -671,11 +679,9 @@
    "Jared Harris"
   ],
   "country": "États-Unis",
-  "synopsis": "Violent Night 2 est un film américain réalisé par Tommy Wirkola et sorti en 2026. Il s'agit de la suite de Violent Night, du même réalisateur, sorti en 2022.",
-  "at": 1797174008109,
-  "jpAt": 1797174434725,
-  "synopsisFull": "En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire qui terrorise les commerçants du centre commercial Silver Bell.\nMais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël",
-  "duration": "1h50"
+  "at": 1797839427161,
+  "jpAt": 1797839894763,
+  "synopsisFull": "En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire qui terrorise les commerçants du centre commercial Silver Bell.\nMais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël"
  },
  "25658": {
   "director": "Mounia Meddour",
@@ -836,8 +842,8 @@
   ],
   "country": "Canada, France",
   "synopsis": "Maudits Français est un film franco-québécois réalisé par Émile Gaudreault et dont la sortie est prévue en 2027. Il est coscénarisée avec Guy Laurent.",
-  "at": 1797174308735,
-  "jpAt": 1797174437967
+  "at": 1797839724387,
+  "jpAt": 1797839899473
  },
  "25677": {
   "at": 1794214108710,
@@ -871,28 +877,14 @@
   "duration": "1h24",
   "minutes": 84,
   "original": "Carlo Acutis. Il giovane santo",
-  "at": 1797173940417,
-  "jpAt": 1797265690485,
-  "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde.",
-  "genre": "Documentaire",
-  "country": "Italie",
-  "director": "Luca Salmaso"
+  "at": 1797839319401
  },
  "25711": {
-  "genre": "Ou téléfilm biographique",
-  "director": "Grant Gee",
-  "cast": [
-   "Anders Danielsen Lie",
-   "Bill Pullman",
-   "Barry Ward",
-   "Laurie Metcalf"
-  ],
-  "country": "Royaume-Uni, États-Unis",
-  "synopsis": "Everybody Digs Bill Evans est un film biographique britannico-irlandais réalisé par Grant Gee et sorti en 2026.",
-  "at": 1797091511071,
-  "jpAt": 1797750732467,
+  "at": 1797839505966,
+  "jpAt": 1797839895895,
   "synopsisFull": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer.",
-  "duration": "1h42"
+  "genre": "Comédie dramatique",
+  "country": "Grande-Bretagne"
  },
  "25712": {
   "director": "Luc Picard",
@@ -1198,19 +1190,19 @@
  },
  "25759": {
   "at": 1797174440142,
-  "jpAt": 1797174440142,
+  "jpAt": 1797839904012,
   "synopsisFull": "Troisième volet des aventures de l'homme-araignée dans le multivers.",
   "genre": "Animation",
   "country": "Etats-Unis"
  },
  "25761": {
   "at": 1797174441228,
-  "jpAt": 1797174441228,
+  "jpAt": 1797839905154,
   "synopsisFull": "La jeunesse de John Rambo."
  },
  "25762": {
   "at": 1797174439053,
-  "jpAt": 1797174439053,
+  "jpAt": 1797839901739,
   "country": "Etats-Unis"
  },
  "25763": {
@@ -1267,5 +1259,20 @@
   "director": "Damien Chazelle",
   "genre": "Musical",
   "country": "Etats-Unis"
+ },
+ "25773": {
+  "at": 1797839900606,
+  "jpAt": 1797839900606,
+  "synopsisFull": "Suite de La Folle Histoire de l'espace de Mel Brooks.",
+  "genre": "Comédie",
+  "country": "Etats-Unis"
+ },
+ "25774": {
+  "at": 1797839902870,
+  "jpAt": 1797839902870,
+  "synopsisFull": "Deux ans après avoir pacifié Vikings et dragons, Harold (Mason Thames), Krokmou, Astrid (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à préparer Harold à sa succession, même si le jeune homme n’est pas encore tout à fait convaincu par ce projet. Préférant de loin parcourir le vaste monde en compagnie de Krokmou pour essayer de résoudre les conflits entre humains et dragons au-delà des rives de Beurk, il va y faire une découverte qui bouleversera sa vie.",
+  "genre": "Animation",
+  "country": "Etats-Unis",
+  "original": "How to Train Your Dragon 2 (2027)"
  }
 }
