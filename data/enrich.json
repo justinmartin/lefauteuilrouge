@@ -177,8 +177,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Paper Tiger est un thriller policier dramatique américain écrit et réalisé par James Gray, sorti en 2026, présenté au festival de Cannes en compétition officielle.",
-  "at": 1797265271095,
-  "jpAt": 1797265696849,
+  "at": 1797926223923,
+  "jpAt": 1797926776512,
   "synopsisFull": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
  },
  "25437": {
@@ -361,18 +361,12 @@
   ]
  },
  "25556": {
-  "director": "Cédric Kahn",
-  "country": "France",
-  "at": 1797265170258,
-  "jpAt": 1797265692568,
+  "at": 1797926142563,
+  "jpAt": 1797926773214,
   "synopsisFull": "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André…tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser.",
+  "director": "Cédric Kahn",
   "genre": "Drame",
-  "duration": "1h44",
-  "cast": [
-   "Zoé Monpart",
-   "Malou Khebizi",
-   "Kenji Peyran"
-  ]
+  "country": "France"
  },
  "25557": {
   "genre": "Comédie",
@@ -520,8 +514,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "You Can See Everything est un film documentaire américain réalisé par Nathan Fielder et Lance Oppenheim et sorti en 2026.",
-  "at": 1797174127707,
-  "jpAt": 1797839897190,
+  "at": 1797926406504,
+  "jpAt": 1797926781086,
   "synopsisFull": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans."
  },
  "25629": {
@@ -722,10 +716,9 @@
   ],
   "country": "France",
   "synopsis": "Un peu avant minuit est un film dramatique français écrit et réalisé par Nicolas Pariser sorti en 2026.",
-  "at": 1797265322348,
-  "jpAt": 1797265698941,
-  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?",
-  "duration": "1h50"
+  "at": 1797926284244,
+  "jpAt": 1797926778734,
+  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
  },
  "25661": {
   "genre": "Comédie dramatique",
@@ -753,11 +746,8 @@
   "country": "Etats-Unis"
  },
  "25663": {
-  "director": "Ludovic Bernard",
-  "country": "France, Belgique",
-  "synopsis": "Avis de tempête est un film franco-belge réalisé Ludovic Bernard et sorti en 2026.",
-  "at": 1797265443722,
-  "jpAt": 1797265699990
+  "at": 1797926462800,
+  "jpAt": 1797926782136
  },
  "25664": {
   "genre": "Ou téléfilm biographique",
@@ -877,14 +867,26 @@
   "duration": "1h24",
   "minutes": 84,
   "original": "Carlo Acutis. Il giovane santo",
-  "at": 1797839319401
+  "at": 1797839319401,
+  "jpAt": 1797926770956,
+  "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde.",
+  "genre": "Documentaire",
+  "country": "Italie",
+  "director": "Luca Salmaso"
  },
  "25711": {
   "at": 1797839505966,
   "jpAt": 1797839895895,
   "synopsisFull": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer.",
   "genre": "Comédie dramatique",
-  "country": "Grande-Bretagne"
+  "country": "Grande-Bretagne",
+  "director": "Grant Gee",
+  "duration": "1h42",
+  "cast": [
+   "Anders Danielsen Lie",
+   "Bill Pullman",
+   "Laurie Metcalf"
+  ]
  },
  "25712": {
   "director": "Luc Picard",
@@ -915,15 +917,10 @@
   "jpAt": 1797578231344
  },
  "25714": {
-  "at": 1794818418388,
-  "jpAt": 1797663863586,
-  "director": "Olivier Ducray",
-  "duration": "1h37",
-  "cast": [
-   "Yvan Attal",
-   "Charlotte Gainsbourg",
-   "Pierre Deladonchamps"
-  ]
+  "country": "France",
+  "synopsis": "L'Homme qui s'envola est un thriller français réalisé par Olivier Ducray et sorti en 2026.",
+  "at": 1797926465035,
+  "jpAt": 1797926783198
  },
  "25715": {
   "director": "Louis-Julien Petit",
@@ -957,8 +954,8 @@
   "director": "Wim Wenders",
   "country": "Allemagne, France",
   "original": "From Inside Out – Die Architektur von Peter Zumthor",
-  "at": 1797265568470,
-  "jpAt": 1797265701030
+  "at": 1797926589586,
+  "jpAt": 1797926784261
  },
  "25719": {
   "at": 1795337893468,
@@ -1061,8 +1058,8 @@
   "minutes": 105,
   "director": "Maxence Voiseux",
   "country": "France, Suisse",
-  "at": 1797265212654,
-  "jpAt": 1797265695704,
+  "at": 1797926165443,
+  "jpAt": 1797926775333,
   "synopsisFull": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans.",
   "genre": "Documentaire"
  },
@@ -1093,8 +1090,8 @@
   ],
   "country": "France, Italie",
   "synopsis": "L'Âge d'or est un film franco-italien réalisé par Bérenger Thouin et sorti en 2026.",
-  "at": 1797265210454,
-  "jpAt": 1797265694662,
+  "at": 1797926163037,
+  "jpAt": 1797926774284,
   "synopsisFull": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste."
  },
  "25733": {
@@ -1132,8 +1129,8 @@
  "25736": {
   "genre": "Documentaire",
   "synopsis": "George Michael: The Faith Tour is a 2026 British concert film featuring English singer-songwriter George Michael, directed by Andy Morahan and David Austin. It documents the Paris shows during the European leg of the Faith Tour (1988–1989), Michael's first headlining solo concert tour.",
-  "at": 1797265149368,
-  "jpAt": 1797265691524,
+  "at": 1797926104078,
+  "jpAt": 1797926772146,
   "synopsisFull": "George Michael était l’une des stars les plus influentes de sa génération ; sa voix et ses talents d’auteur-compositeur ont défini une époque.\nComposé de séquences 35mm redécouvertes totalement inédites, filmé lors de sa performance au Palais Omnisports de Paris Bercy en mai 1988, ce film capture George au sommet de sa puissance créative lors de la tournée de l’album Faith qui a battu tous les records.\nRestauré et remastérisé par des experts, GEORGE MICHAEL : THE FAITH TOUR transforme ce moment culturel emblématique en une expérience cinématographique spectaculaire. Un court métrage original \"Finding Faith\" réalisé par Mary McCartney ouvre le film, utilisant des enregistrements audios et des images récemment découverts datant de l’époque de l’album Faith - 1986–1988, créant une rare et intime « capsule temporelle », offrant un aperçu saisissant de l’état d’esprit de George à ce moment charnière de sa vie.",
   "country": "Grande-Bretagne"
  },
@@ -1144,14 +1141,9 @@
   "director": "Rafiki Fariala",
   "country": "République centrafricaine, République démocratique du Congo",
   "synopsis": "Congo Boy est un film dramatique initiatique franco-kinocongolo-centrafricain réalisé par Rafiki Fariala, sorti en 2026.",
-  "at": 1797265273195,
-  "jpAt": 1797265697900,
-  "synopsisFull": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
-  "cast": [
-   "Bradley Fiomona",
-   "Dieufera Sana",
-   "Hubert Ngbolo"
-  ]
+  "at": 1797926226133,
+  "jpAt": 1797926777679,
+  "synopsisFull": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
  },
  "25751": {
   "at": 1796639835549,
@@ -1165,7 +1157,7 @@
  },
  "25757": {
   "at": 1796639845124,
-  "jpAt": 1797265702070,
+  "jpAt": 1797926785314,
   "genre": "Thriller",
   "country": "Etats-Unis",
   "original": "Panic Carefully"
@@ -1274,5 +1266,14 @@
   "genre": "Animation",
   "country": "Etats-Unis",
   "original": "How to Train Your Dragon 2 (2027)"
+ },
+ "25775": {
+  "at": 1797926779911,
+  "jpAt": 1797926779911,
+  "synopsisFull": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se lance dans une aventure extraordinaire à la recherche du chant qui pourra sauver les océans.",
+  "genre": "Animation",
+  "country": "Allemagne",
+  "original": "Der letzte Walsänger",
+  "director": "Reza Memari,Steven Majaury"
  }
 }
