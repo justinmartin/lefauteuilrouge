@@ -8,11 +8,17 @@
  "24539": {
   "synopsis": "Avengers: Doomsday ou Avengers : Docteur Doom au Québec, est un film américain réalisé par Anthony et Joe Russo et sorti en 2026.",
   "at": 1797368123921,
-  "jpAt": 1797368418690,
+  "jpAt": 1798012572158,
   "synopsisFull": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent.",
   "director": "- Russo (brothers)",
   "genre": "Comicbook",
-  "country": "Etats-Unis"
+  "country": "Etats-Unis",
+  "duration": "2h31",
+  "cast": [
+   "Robert Downey Jr.",
+   "Chris Evans",
+   "Chris Hemsworth"
+  ]
  },
  "24649": {
   "genre": "Drame",
@@ -68,7 +74,12 @@
   "genre": "Science Fiction",
   "country": "Etats-Unis",
   "original": "Dune: Part Three",
-  "duration": "2h30"
+  "duration": "2h30",
+  "cast": [
+   "Timothée Chalamet",
+   "Zendaya",
+   "Jason Momoa"
+  ]
  },
  "25290": {
   "genre": "Comédie noire",
@@ -366,7 +377,13 @@
   "synopsisFull": "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André…tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser.",
   "director": "Cédric Kahn",
   "genre": "Drame",
-  "country": "France"
+  "country": "France",
+  "duration": "1h44",
+  "cast": [
+   "Zoé Monpart",
+   "Malou Khebizi",
+   "Kenji Peyran"
+  ]
  },
  "25557": {
   "genre": "Comédie",
@@ -519,20 +536,13 @@
   "synopsisFull": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans."
  },
  "25629": {
-  "genre": "Et téléfilm d'action",
   "duration": "1h38",
   "minutes": 98,
-  "cast": [
-   "Liam Neeson",
-   "Marisa Tomei",
-   "Ving Rhames",
-   "Michael Chiklis"
-  ],
-  "country": "États-Unis, Australie",
-  "synopsis": "The Mongoose est un film américano-australien réalisé par Mark Vanselow et sorti en 2026. Il met en scène Liam Neeson, Marisa Tomei, Ving Rhames, Marcus Thomas, Maurice Marvel Meredith et Michael Chiklis.",
-  "at": 1797367922979,
-  "jpAt": 1797368412545,
-  "synopsisFull": "Le héros de guerre, Ryan « Fang » Flanagan, est accusé d'un crime qu'il n'a pas commis. N'ayant plus rien à perdre, il entraîne la police dans une course-poursuite à travers le pays, retransmise en direct à la télévision."
+  "at": 1798012061875,
+  "jpAt": 1798012567416,
+  "synopsisFull": "Le héros de guerre, Ryan « Fang » Flanagan, est accusé d'un crime qu'il n'a pas commis. N'ayant plus rien à perdre, il entraîne la police dans une course-poursuite à travers le pays, retransmise en direct à la télévision.",
+  "genre": "Aventure - Action",
+  "country": "Etats-Unis"
  },
  "25631": {
   "at": 1792910697923,
@@ -576,10 +586,16 @@
   "director": "Philippe de Chauveron",
   "country": "France",
   "synopsis": "Un bon patron est une comédie française réalisée par Philippe de Chauveron sortie en 2026. Il s'agit d'un remake du film espagnol El buen patrón de Fernando León de Aranoa sorti en 2021.",
-  "at": 1797367913961,
-  "jpAt": 1797368411514,
+  "at": 1798012018928,
+  "jpAt": 1798012566258,
   "synopsisFull": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?",
-  "genre": "Comédie"
+  "genre": "Comédie",
+  "duration": "1h27",
+  "cast": [
+   "Didier Bourdon",
+   "Catherine Frot",
+   "Jean-François Cayrey"
+  ]
  },
  "25649": {
   "at": 1797663288450,
@@ -718,7 +734,8 @@
   "synopsis": "Un peu avant minuit est un film dramatique français écrit et réalisé par Nicolas Pariser sorti en 2026.",
   "at": 1797926284244,
   "jpAt": 1797926778734,
-  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
+  "synopsisFull": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?",
+  "duration": "1h50"
  },
  "25661": {
   "genre": "Comédie dramatique",
@@ -760,9 +777,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Madden est un film américain réalisé par David O. Russell et sorti en 2026. Il s'agit d'un film biographique sur John Madden. Le film s'intéresse à sa carrière à succès en tant qu'entraîneur de football américain ainsi qu'à sa participation au développement du jeu vidéo Madden NFL.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f3/Madden_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1797368042746,
-  "jpAt": 1797368416644,
+  "at": 1798012145349,
+  "jpAt": 1798012570857,
   "synopsisFull": "Inspiré de la vie d'une icône américaine adorée de tous, Madden retrace le parcours incroyable de John Madden aux côtés de son meilleur ami et visionnaire Al Davis – d'un partenariat couronné par une victoire au Super Bowl avec les Raiders, à sa consécration en tant que voix la plus emblématique du football américain, jusqu'à la création du jeu vidéo mondialement célèbre Madden NFL."
  },
  "25666": {
@@ -920,7 +936,14 @@
   "country": "France",
   "synopsis": "L'Homme qui s'envola est un thriller français réalisé par Olivier Ducray et sorti en 2026.",
   "at": 1797926465035,
-  "jpAt": 1797926783198
+  "jpAt": 1797926783198,
+  "director": "Olivier Ducray",
+  "duration": "1h37",
+  "cast": [
+   "Yvan Attal",
+   "Charlotte Gainsbourg",
+   "Pierre Deladonchamps"
+  ]
  },
  "25715": {
   "director": "Louis-Julien Petit",
@@ -1015,8 +1038,8 @@
   ],
   "country": "France, Espagne",
   "synopsis": "Bunker est un film franco-espagnol réalisé par Florian Zeller et sorti en 2026.",
-  "at": 1796918589583,
-  "jpAt": 1797578233627,
+  "at": 1798012343340,
+  "jpAt": 1798012573314,
   "synopsisFull": "Un architecte de renom se voit proposer de concevoir, dans le plus grand secret, un bunker de survie pour un milliardaire convaincu que la fin du monde est proche. Tandis qu’il se laisse séduire par ce projet moralement ambigu, son épouse commence à remettre en question leur mariage. Après 17 ans de vie commune, ont-ils encore les mêmes ..."
  },
  "25725": {
@@ -1099,23 +1122,16 @@
   "country": "États-Unis",
   "synopsis": "Infirmary is a 2026 American independent found-footage psychological horror film directed by Nicholas Pineda in his film directorial debut, and co-written by Pineda and Katy Krauland.",
   "at": 1797367984659,
-  "jpAt": 1797368414594,
+  "jpAt": 1798012569710,
   "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
  },
  "25734": {
   "country": "France",
   "synopsis": "Ce qui nous mène à toi est un film dramatique français réalisé par Khalil Cherti et sorti en 2026.",
-  "at": 1797367982435,
-  "jpAt": 1797368413566,
+  "at": 1798012086509,
+  "jpAt": 1798012568563,
   "synopsisFull": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
-  "genre": "Drame",
-  "director": "Khalil Cherti",
-  "duration": "1h35",
-  "cast": [
-   "Nina Meurisse",
-   "Sofian Khammes",
-   "Maria de Medeiros"
-  ]
+  "genre": "Drame"
  },
  "25735": {
   "at": 1795946162830,
@@ -1143,7 +1159,12 @@
   "synopsis": "Congo Boy est un film dramatique initiatique franco-kinocongolo-centrafricain réalisé par Rafiki Fariala, sorti en 2026.",
   "at": 1797926226133,
   "jpAt": 1797926777679,
-  "synopsisFull": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
+  "synopsisFull": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
+  "cast": [
+   "Bradley Fiomona",
+   "Dieufera Sana",
+   "Hubert Ngbolo"
+  ]
  },
  "25751": {
   "at": 1796639835549,
@@ -1274,6 +1295,7 @@
   "genre": "Animation",
   "country": "Allemagne",
   "original": "Der letzte Walsänger",
-  "director": "Reza Memari,Steven Majaury"
+  "director": "Reza Memari,Steven Majaury",
+  "duration": "1h31"
  }
 }
