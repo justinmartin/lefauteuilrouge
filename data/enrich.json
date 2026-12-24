@@ -122,18 +122,25 @@
   "country": "France, Italie",
   "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et sorti en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
   "at": 1797493510075,
-  "jpAt": 1797493871487,
+  "jpAt": 1798099150760,
   "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
   "duration": "2h18"
  },
  "25301": {
-  "at": 1792827082367,
-  "jpAt": 1797663861225,
-  "genre": "Aventure - Action",
-  "country": "Etats-Unis",
-  "original": "Jumanji: Open World",
+  "genre": "Ou téléfilm d'aventure",
+  "duration": "2h01",
+  "minutes": 121,
   "director": "Jake Kasdan",
-  "duration": "2h01"
+  "cast": [
+   "Jack Black",
+   "Kevin Hart",
+   "Karen Gillan"
+  ],
+  "country": "États-Unis",
+  "synopsis": "Jumanji : Bienvenue dans notre monde ou Jumanji : En monde ouvert au Québec est un film américain réalisé par Jake Kasdan et sorti en 2026.",
+  "at": 1798098844598,
+  "jpAt": 1798099153175,
+  "original": "Jumanji: Open World"
  },
  "25336": {
   "genre": "Comédie",
@@ -164,8 +171,8 @@
   ],
   "country": "Espagne, France",
   "synopsis": "La bola negra est un film dramatique espagnol réalisé par Los Javis, sorti en 2026.",
-  "at": 1797493570999,
-  "jpAt": 1797493872631,
+  "at": 1798098783070,
+  "jpAt": 1798099152041,
   "synopsisFull": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
  },
  "25410": {
@@ -696,17 +703,10 @@
  "25658": {
   "director": "Mounia Meddour",
   "country": "France",
-  "synopsis": "Malika est un film biographique français réalisé par Mounia Meddour et sorti en 2026. Il est inspiré de la vie de la cantatrice française Malika Bellaribi Le Moal.",
-  "at": 1797425523802,
-  "jpAt": 1797425948722,
+  "at": 1798098628548,
+  "jpAt": 1798099148352,
   "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-  "genre": "Comédie dramatique",
-  "duration": "1h26",
-  "cast": [
-   "Lilya Adad",
-   "Camille Razat",
-   "Elsa Zylberstein"
-  ]
+  "genre": "Comédie dramatique"
  },
  "25659": {
   "genre": "Drame",
@@ -716,10 +716,10 @@
    "Vincent Lindon"
   ],
   "country": "France",
-  "at": 1797493467910,
-  "jpAt": 1797493870272,
-  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
-  "duration": "1h42"
+  "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
+  "at": 1798098669760,
+  "jpAt": 1798099149474,
+  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
  },
  "25660": {
   "genre": "Drame",
@@ -1072,7 +1072,7 @@
   "country": "Royaume-Uni",
   "synopsis": "The Nightingale is a 1981 film directed by Christine Edzard and produced by Richard B. Goodwin at Sands Films Studios in London. The film features Richard Goolden, Mandy Carlin and John Dalby.",
   "at": 1797425825385,
-  "jpAt": 1797425950865,
+  "jpAt": 1798099155451,
   "synopsisFull": "Vianne et Isabelle, deux soeurs fraîchement majeures, voient leur quoditien bouleversé avec l'entrée en guerre de la France contre le régime nazi. Sous l'occupation allemande, elles rentrent dans un réseau de résistantes qui, avec des aviateurs alliés, cachent des enfants juifs.",
   "original": "The Nightingale"
  },
@@ -1121,8 +1121,8 @@
   "genre": "Cinéma indépendant",
   "country": "États-Unis",
   "synopsis": "Infirmary is a 2026 American independent found-footage psychological horror film directed by Nicholas Pineda in his film directorial debut, and co-written by Pineda and Katy Krauland.",
-  "at": 1797367984659,
-  "jpAt": 1798012569710,
+  "at": 1798098607591,
+  "jpAt": 1798099147210,
   "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
  },
  "25734": {
@@ -1131,7 +1131,14 @@
   "at": 1798012086509,
   "jpAt": 1798012568563,
   "synopsisFull": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
-  "genre": "Drame"
+  "genre": "Drame",
+  "director": "Khalil Cherti",
+  "duration": "1h35",
+  "cast": [
+   "Nina Meurisse",
+   "Sofian Khammes",
+   "Maria de Medeiros"
+  ]
  },
  "25735": {
   "at": 1795946162830,
@@ -1184,22 +1191,15 @@
   "original": "Panic Carefully"
  },
  "25758": {
-  "genre": "Drame",
   "duration": "1h43",
   "minutes": 103,
-  "cast": [
-   "Louis Garrel",
-   "Jasmine Trinca",
-   "Angela Finocchiaro",
-   "Hippolyte Girardot"
-  ],
-  "country": "Italie, France",
   "original": "Succederà questa notte",
-  "synopsis": "Les Cœurs affamés est une comédie dramatique et romantique franco-hispano-italienne réalisée par Nanni Moretti et sortie en 2026.",
-  "at": 1797425703568,
-  "jpAt": 1797425949801,
+  "at": 1798098902176,
+  "jpAt": 1798099154309,
   "synopsisFull": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.\nMatteo n’arrive pas à oublier cette brève et improbable rencontre.\nPendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.\nJusqu’au jour où le destin les réunit à nouveau…",
-  "director": "Nanni Moretti"
+  "director": "Nanni Moretti",
+  "genre": "Romance",
+  "country": "Italie"
  },
  "25759": {
   "at": 1797174440142,
