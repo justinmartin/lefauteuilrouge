@@ -6,19 +6,19 @@
   "country": "Etats-Unis"
  },
  "24539": {
-  "synopsis": "Avengers: Doomsday ou Avengers : Docteur Doom au Québec, est un film américain réalisé par Anthony et Joe Russo et sorti en 2026.",
-  "at": 1797368123921,
-  "jpAt": 1798012572158,
-  "synopsisFull": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent.",
-  "director": "- Russo (brothers)",
-  "genre": "Comicbook",
-  "country": "Etats-Unis",
-  "duration": "2h31",
+  "genre": "Cinéma de science-fiction",
+  "duration": "2h30",
+  "minutes": 150,
+  "director": "Joe Russo, Anthony Russo",
   "cast": [
-   "Robert Downey Jr.",
-   "Chris Evans",
-   "Chris Hemsworth"
-  ]
+   "Chris Hemsworth",
+   "Sebastian Stan"
+  ],
+  "country": "États-Unis",
+  "synopsis": "Avengers: Doomsday, ou Avengers : Docteur Doom au Québec, est un film américain réalisé par Anthony et Joe Russo et sorti en 2026.",
+  "at": 1798185906456,
+  "jpAt": 1798186216115,
+  "synopsisFull": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent."
  },
  "24649": {
   "genre": "Drame",
@@ -121,10 +121,9 @@
   ],
   "country": "France, Italie",
   "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et sorti en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
-  "at": 1797493510075,
-  "jpAt": 1798099150760,
-  "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
-  "duration": "2h18"
+  "at": 1798185845312,
+  "jpAt": 1798186214821,
+  "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
  },
  "25301": {
   "genre": "Ou téléfilm d'aventure",
@@ -338,16 +337,10 @@
   "genre": "Drame",
   "director": "Carlos Reygadas",
   "synopsis": "Heil Jupiter! is a 2026 drama film written and directed by Carlos Reygadas. A co-production of Mexico, Poland, Norway, Portugal, Sweden, Switzerland, and the United States, it stars newcomers Neli de la Rosa, Alexis Sánchez Alonso, Flor de León, Alexis Said Villa de León, Morgan Krantz, and Mónica Calle.",
-  "at": 1797577745448,
-  "jpAt": 1797578228876,
+  "at": 1798185784443,
+  "jpAt": 1798186213517,
   "synopsisFull": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
-  "country": "France",
-  "duration": "1h27",
-  "cast": [
-   "Denis Ménochet",
-   "André Dussollier",
-   "Reda Kateb"
-  ]
+  "country": "France"
  },
  "25551": {
   "cast": [
@@ -366,7 +359,7 @@
  },
  "25553": {
   "at": 1797577724943,
-  "jpAt": 1797578227736,
+  "jpAt": 1798186212219,
   "synopsisFull": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…",
   "genre": "Comédie",
   "country": "France",
@@ -706,7 +699,13 @@
   "at": 1798098628548,
   "jpAt": 1798099148352,
   "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-  "genre": "Comédie dramatique"
+  "genre": "Comédie dramatique",
+  "duration": "1h26",
+  "cast": [
+   "Lilya Adad",
+   "Camille Razat",
+   "Elsa Zylberstein"
+  ]
  },
  "25659": {
   "genre": "Drame",
@@ -719,7 +718,8 @@
   "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
   "at": 1798098669760,
   "jpAt": 1798099149474,
-  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
+  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
+  "duration": "1h42"
  },
  "25660": {
   "genre": "Drame",
@@ -869,8 +869,8 @@
   ],
   "country": "États-Unis",
   "synopsis": "Club Kid est un film américain écrit et réalisé par Jordan Firstman, sorti en 2026.",
-  "at": 1797577656902,
-  "jpAt": 1797578226582
+  "at": 1798185718156,
+  "jpAt": 1798186211041
  },
  "25705": {
   "at": 1797750226287,
@@ -930,7 +930,8 @@
   "synopsis": "Roma elastica est une comédie dramatique franco-italienne écrite et réalisée par Bertrand Mandico et sortie en 2026. Le film est présenté en avant-première mondiale au festival de Cannes 2026.",
   "poster": "https://upload.wikimedia.org/wikipedia/en/c/cc/Roma_Elastica_%282026%29_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "at": 1797577922591,
-  "jpAt": 1797578231344
+  "jpAt": 1798186217258,
+  "synopsisFull": "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
  },
  "25714": {
   "country": "France",
@@ -1199,7 +1200,12 @@
   "synopsisFull": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.\nMatteo n’arrive pas à oublier cette brève et improbable rencontre.\nPendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.\nJusqu’au jour où le destin les réunit à nouveau…",
   "director": "Nanni Moretti",
   "genre": "Romance",
-  "country": "Italie"
+  "country": "Italie",
+  "cast": [
+   "Louis Garrel",
+   "Jasmine Trinca",
+   "Angela Finocchiaro"
+  ]
  },
  "25759": {
   "at": 1797174440142,
@@ -1220,7 +1226,7 @@
  },
  "25763": {
   "at": 1797578234790,
-  "jpAt": 1797578234790,
+  "jpAt": 1798186218386,
   "original": "The Lord of the Rings: The Hunt for Gollum"
  },
  "25766": {
