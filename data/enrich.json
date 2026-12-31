@@ -172,7 +172,7 @@
   "country": "Espagne, France",
   "synopsis": "La bola negra est un film dramatique espagnol réalisé par Los Javis, sorti en 2026.",
   "at": 1798098783070,
-  "jpAt": 1798099152041,
+  "jpAt": 1798706559684,
   "synopsisFull": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
  },
  "25410": {
@@ -414,18 +414,13 @@
   ]
  },
  "25556": {
-  "at": 1797926142563,
-  "jpAt": 1798534813126,
-  "synopsisFull": "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André…tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser.",
   "director": "Cédric Kahn",
-  "genre": "Drame",
   "country": "France",
-  "duration": "1h44",
-  "cast": [
-   "Zoé Monpart",
-   "Malou Khebizi",
-   "Kenji Peyran"
-  ]
+  "synopsis": "15/18 est un film français réalisé par Cédric Kahn et sorti en 2026.",
+  "at": 1798705983481,
+  "jpAt": 1798706555383,
+  "synopsisFull": "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André…tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser.",
+  "genre": "Drame"
  },
  "25557": {
   "genre": "Comédie",
@@ -640,7 +635,13 @@
   "at": 1798619477857,
   "jpAt": 1798620191317,
   "synopsisFull": "En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?",
-  "genre": "Comédie"
+  "genre": "Comédie",
+  "duration": "1h27",
+  "cast": [
+   "Didier Bourdon",
+   "Catherine Frot",
+   "Jean-François Cayrey"
+  ]
  },
  "25649": {
   "synopsis": "Il faut brûler maman est un film français écrit et réalisé par Albert Dupontel et sorti en novembre 2026.",
@@ -743,16 +744,11 @@
  "25658": {
   "director": "Mounia Meddour",
   "country": "France",
-  "at": 1798098628548,
-  "jpAt": 1798099148352,
+  "synopsis": "Malika est un film biographique français réalisé par Mounia Meddour et sorti en 2026. Il est inspiré de la vie de la cantatrice française Malika Bellaribi Le Moal.",
+  "at": 1798706043596,
+  "jpAt": 1798706557524,
   "synopsisFull": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-  "genre": "Comédie dramatique",
-  "duration": "1h26",
-  "cast": [
-   "Lilya Adad",
-   "Camille Razat",
-   "Elsa Zylberstein"
-  ]
+  "genre": "Comédie dramatique"
  },
  "25659": {
   "genre": "Drame",
@@ -763,10 +759,9 @@
   ],
   "country": "France",
   "synopsis": "Un bon petit soldat est un film français réalisé par Stéphane Brizé et sorti en 2026.",
-  "at": 1798098669760,
-  "jpAt": 1798099149474,
-  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
-  "duration": "1h42"
+  "at": 1798706103270,
+  "jpAt": 1798706558554,
+  "synopsisFull": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
  },
  "25660": {
   "genre": "Drame",
@@ -933,7 +928,8 @@
   "original": "Carlo Acutis. Il giovane santo",
   "at": 1798447670003,
   "jpAt": 1798534810930,
-  "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde."
+  "synopsisFull": "Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde.",
+  "director": "Luca Salmaso"
  },
  "25711": {
   "genre": "Ou téléfilm biographique",
@@ -948,7 +944,8 @@
   "synopsis": "Everybody Digs Bill Evans est un film biographique britannico-irlandais réalisé par Grant Gee et sorti en 2026.",
   "at": 1798619765329,
   "jpAt": 1798620195409,
-  "synopsisFull": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
+  "synopsisFull": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer.",
+  "duration": "1h42"
  },
  "25712": {
   "director": "Luc Picard",
@@ -1027,8 +1024,8 @@
   "director": "Wim Wenders",
   "country": "Allemagne, France",
   "original": "From Inside Out – Die Architektur von Peter Zumthor",
-  "at": 1797926589586,
-  "jpAt": 1798534824309
+  "at": 1798706350953,
+  "jpAt": 1798706561742
  },
  "25719": {
   "at": 1795337893468,
@@ -1173,8 +1170,8 @@
   "genre": "Cinéma indépendant",
   "country": "États-Unis",
   "synopsis": "Infirmary is a 2026 American independent found-footage psychological horror film directed by Nicholas Pineda in his film directorial debut, and co-written by Pineda and Katy Krauland.",
-  "at": 1798098607591,
-  "jpAt": 1798099147210,
+  "at": 1798706041492,
+  "jpAt": 1798706556406,
   "synopsisFull": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique. Les images de vidéosurveillance montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs."
  },
  "25734": {
@@ -1183,7 +1180,14 @@
   "at": 1798619584136,
   "jpAt": 1798620193365,
   "synopsisFull": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
-  "genre": "Drame"
+  "genre": "Drame",
+  "director": "Khalil Cherti",
+  "duration": "1h35",
+  "cast": [
+   "Nina Meurisse",
+   "Sofian Khammes",
+   "Maria de Medeiros"
+  ]
  },
  "25735": {
   "at": 1795946162830,
@@ -1240,7 +1244,7 @@
   "minutes": 103,
   "original": "Succederà questa notte",
   "at": 1798098902176,
-  "jpAt": 1798099154309,
+  "jpAt": 1798706560712,
   "synopsisFull": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.\nMatteo n’arrive pas à oublier cette brève et improbable rencontre.\nPendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.\nJusqu’au jour où le destin les réunit à nouveau…",
   "director": "Nanni Moretti",
   "genre": "Romance",
@@ -1411,7 +1415,9 @@
   "jpAt": 1798358487001,
   "synopsisFull": "Automne 2011. Un matin, une femme arrive en lisière d’une ville de la Drôme. Un centre commercial, un garage, une cafétéria où elle se fait engager comme serveuse. Alice a passé vingt ans au Québec, c’est ce qu’elle dit. Dans un garage voisin, elle se lie avec un jeune mécano de vingt-cinq ans, Milo.",
   "genre": "Comédie dramatique",
-  "country": "France"
+  "country": "France",
+  "director": "Nicole Garcia",
+  "duration": "1h55"
  },
  "25792": {
   "at": 1798358494440,
