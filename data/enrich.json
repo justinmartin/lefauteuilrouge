@@ -1,7 +1,7 @@
 {
  "24471": {
   "at": 1792827095190,
-  "jpAt": 1798271847348,
+  "jpAt": 1798878924227,
   "genre": "Animation",
   "country": "Etats-Unis"
  },
@@ -16,20 +16,20 @@
   ],
   "country": "États-Unis",
   "synopsis": "Avengers: Doomsday, ou Avengers : Docteur Doom au Québec, est un film américain réalisé par Anthony et Joe Russo et sorti en 2026.",
-  "at": 1798185906456,
-  "jpAt": 1798793977462,
+  "at": 1798878308385,
+  "jpAt": 1798878908036,
   "synopsisFull": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent."
  },
  "24982": {
   "at": 1792827094281,
-  "jpAt": 1798271846328,
+  "jpAt": 1798878923076,
   "director": "Shawn Levy",
   "genre": "Fantasy",
   "country": "Etats-Unis"
  },
  "25045": {
   "at": 1792827075962,
-  "jpAt": 1798271829791,
+  "jpAt": 1798878906905,
   "genre": "Animation",
   "country": "France"
  },
@@ -73,7 +73,8 @@
   "synopsis": "Changer l'eau des fleurs est un film franco-italien réalisé par Jean-Pierre Jeunet et sorti en 2026. Il s'agit d'une adaptation du roman du même nom de Valérie Perrin.",
   "at": 1798793555516,
   "jpAt": 1798793976164,
-  "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+  "synopsisFull": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
+  "duration": "2h18"
  },
  "25301": {
   "genre": "Ou téléfilm d'aventure",
@@ -111,7 +112,7 @@
  "25410": {
   "at": 1792750689018,
   "synopsisFull": "Le mammouth Manny, le tigre à dents de sabre Diego, le paresseux Sid, la belette borgne Buck et la mammouth femelle Ellie, sans oublier les chasseurs de noisettes invétérés que sont Scrat et Baby Scrat, ou bien encore les turbulents opossums Crash et Eddie. Jaillissant d’un volcan en pleine éruption, tous se lancent bientôt tête baissée dans une nouvelle aventure déjantée au cours de laquelle, entre dinosaures et coulées de lave, ils vont être amenés à arpenter des recoins encore inexplorés du Monde perdu…",
-  "jpAt": 1798271843229,
+  "jpAt": 1798878918340,
   "genre": "Animation",
   "country": "Etats-Unis",
   "original": "Ice Age: Boiling Point"
@@ -150,7 +151,7 @@
  "25469": {
   "at": 1792750685873,
   "synopsisFull": "Le Royaume d’Orïsha nous plonge dans le monde épique et fantastique d'Orïsha, une jeune femme qui se lance dans une quête pour rendre à son peuple la magie qui lui a été violemment arrachée. Avec son frère, elle s'allie à la fille et au fils du roi afin de lutter contre son règne brutal.",
-  "jpAt": 1798271838080,
+  "jpAt": 1798878912625,
   "genre": "Fantasy",
   "country": "Etats-Unis",
   "original": "Children of Blood and Bone"
@@ -189,7 +190,7 @@
  "25483": {
   "at": 1792750686888,
   "synopsisFull": "Paris, 1914. Une série de meurtres spectaculaires secoue la ville. Sur chaque scène de crime, une signature tracée à la craie comme une déclaration de guerre : la lettre « F »… La presse s’emballe, l’opinion publique vacille. L’inspecteur Juve se lance à la poursuite d’un ennemi sans visage, insaisissable, dont les méthodes défient toute logique, toute morale… Fantômas. Le combat s’engage entre les deux hommes avant que le monde ne bascule dans le chaos…",
-  "jpAt": 1798271840153,
+  "jpAt": 1798878914913,
   "genre": "Aventure - Action",
   "country": "France"
  },
@@ -343,6 +344,25 @@
   "synopsisFull": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais.",
   "duration": "2h07"
  },
+ "25607": {
+  "genre": "Thriller",
+  "duration": "1h46",
+  "minutes": 106,
+  "director": "Anton Corbijn",
+  "cast": [
+   "Helen Mirren",
+   "Alden Ehrenreich",
+   "Olivia Cooke",
+   "Juliet Stevenson"
+  ],
+  "country": "Royaume-Uni, Italie",
+  "original": "A Talent for Murder",
+  "synopsis": "Un talent pour le crime est un thriller italo-helvéto-américano-britannique réalisé par Anton Corbijn et sorti en 2026.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/6/63/A_Talent_for_Murder_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "at": 1798878668858,
+  "jpAt": 1798878921930,
+  "synopsisFull": "La solitude de Patricia Highsmith dans les Alpes suisses est interrompue par Edward, un jeune agent littéraire envoyé par sa maison d'édition pour la convaincre d'écrire un dernier roman de Tom Ripley. Highsmith utilise son imagination macabre pour effrayer Edward, mais avant qu'ils ne s'en rendent compte, une collaboration s'instaure entre eux."
+ },
  "25615": {
   "genre": "Ou téléfilm biographique",
   "director": "Paweł Pawlikowski",
@@ -439,11 +459,7 @@
   ],
   "country": "Allemagne",
   "synopsis": "Le Bois de Klara est un drame historique franco-allemand réalisé par Volker Schlöndorff et sorti en 2026. Il s'agit d'une adaptation du roman partiellement autobiographique Le Bois de Klara de Jenny Erpenbeck, paru en 2007.",
-  "at": 1798271702055,
-  "jpAt": 1798358496800,
-  "synopsisFull": "Une maison située au bord d'un lac près de Berlin devient le témoin d'un siècle d'événements qui ont remodelé le monde qui l'entoure : la montée du nazisme et les ravages de la guerre, l'occupation soviétique, la réunification de l'Allemagne et l'aube d'une ère nouvelle.",
-  "genre": "Drame",
-  "original": "Heimsuchung - Eine Jahrhundertgeschichte"
+  "at": 1798878607205
  },
  "25656": {
   "genre": "Ou téléfilm criminel",
@@ -535,7 +551,7 @@
  },
  "25674": {
   "at": 1794214104269,
-  "jpAt": 1798271831941,
+  "jpAt": 1798878909188,
   "synopsisFull": "Dans la ville rétrofuturiste de Metropia, le détective privé Raymond Gunn est pris dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.",
   "director": "Brad Bird",
   "duration": "1h59",
@@ -576,7 +592,7 @@
  },
  "25677": {
   "at": 1794214108710,
-  "jpAt": 1798271842208,
+  "jpAt": 1798878917195,
   "synopsisFull": "Les cours reprennent à Jules Ferry, le célèbre établissement n’a pas changé sa formule, aux pires élèves, les pires profs ! Lors d’un voyage scolaire, les profs et Boulard sont projetés dans le passé, en pleine bataille napoléonienne. Ils se retrouvent alors à une époque où l’école publique n’existe pas encore, et vont, sans ..."
  },
  "25711": {
@@ -622,7 +638,7 @@
   "country": "France, Italie",
   "synopsis": "Roma elastica est une comédie dramatique franco-italienne écrite et réalisée par Bertrand Mandico et sortie en 2026. Le film est présenté en avant-première mondiale au festival de Cannes 2026.",
   "at": 1798271404693,
-  "jpAt": 1798271832957,
+  "jpAt": 1798878910336,
   "synopsisFull": "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…",
   "duration": "1h47"
  },
@@ -638,8 +654,11 @@
  "25715": {
   "director": "Louis-Julien Petit",
   "at": 1797663548046,
-  "jpAt": 1798271833990,
-  "duration": "1h41"
+  "jpAt": 1798878911482,
+  "duration": "1h41",
+  "synopsisFull": "Arthur et Maxime rêvent d’être parents, quitte à devenir hors la loi. Leurs proches décident de s’en mêler, chacun avec ses convictions et ses idées.... Le problème, c'est qu'elles ne sont pas toutes bonnes",
+  "genre": "Comédie dramatique",
+  "country": "France"
  },
  "25716": {
   "genre": "Super-héros",
@@ -678,7 +697,7 @@
  },
  "25722": {
   "at": 1796352028570,
-  "jpAt": 1798271839119,
+  "jpAt": 1798878913769,
   "synopsisFull": "Adam est somnambule : dès qu’il s’endort, il change totalement de personnalité… et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n’ a aucun souvenir de ce qui s’est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison.",
   "genre": "Comédie",
   "country": "France",
@@ -723,13 +742,13 @@
  },
  "25725": {
   "at": 1796352038082,
-  "jpAt": 1798271844278,
+  "jpAt": 1798878919481,
   "synopsisFull": "Venise, ses canaux, ses superstitions. Après avoir arpenté pendant des années les rues de la Cité des Doges, Nero, un chat noir au passé bien rempli, commence à se demander s’il a vraiment mené les bonnes vies. Endetté comme jamais auprès de Rocco - le parrain de la pègre locale - il se retrouve dans une situation tellement délicate ...",
   "original": "Gatto"
  },
  "25726": {
   "at": 1796352039133,
-  "jpAt": 1798271845312,
+  "jpAt": 1798878920626,
   "original": "The Exorcist: Martyrs"
  },
  "25727": {
@@ -750,9 +769,8 @@
   "director": "Christine Edzard",
   "country": "Royaume-Uni",
   "synopsis": "The Nightingale is a 1981 film directed by Christine Edzard and produced by Richard B. Goodwin at Sands Films Studios in London. The film features Richard Goolden, Mandy Carlin and John Dalby.",
-  "poster": "https://upload.wikimedia.org/wikipedia/en/a/aa/Poster_for_Nightingale_Film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "at": 1798271583956,
-  "jpAt": 1798271841174,
+  "at": 1798878486799,
+  "jpAt": 1798878916060,
   "synopsisFull": "Vianne et Isabelle, deux soeurs fraîchement majeures, voient leur quoditien bouleversé avec l'entrée en guerre de la France contre le régime nazi. Sous l'occupation allemande, elles rentrent dans un réseau de résistantes qui, avec des aviateurs alliés, cachent des enfants juifs.",
   "original": "The Nightingale"
  },
@@ -981,5 +999,48 @@
   "poster": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Take_2027_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "at": 1798357926013,
   "jpAt": 1798358485825
+ },
+ "25810": {
+  "at": 1798878929926,
+  "jpAt": 1798878929926,
+  "genre": "Comicbook",
+  "country": "Etats-Unis"
+ },
+ "25811": {
+  "at": 1798878928791,
+  "jpAt": 1798878928791,
+  "genre": "Animation",
+  "country": "Etats-Unis",
+  "original": "Frozen 3"
+ },
+ "25812": {
+  "at": 1798878931059,
+  "jpAt": 1798878931059,
+  "synopsisFull": "Millie vit à New York et pense enfin avoir trouvé une forme de stabilité en travaillant pour une nouvelle famille aisée, les Garrick. Mais elle va rapidement découvrir que derrière les murs impeccables de l'appartement new-yorkais se cachent de sombres secrets. La jeune femme comprend que ses employeurs ne sont peut-être pas ceux qu’ils prétendent être…",
+  "director": "Paul Feig",
+  "genre": "Thriller",
+  "country": "Etats-Unis",
+  "original": "The Housemaid's Secret"
+ },
+ "25813": {
+  "at": 1798878925370,
+  "jpAt": 1798878925370,
+  "director": "James Gunn",
+  "genre": "Comicbook",
+  "country": "Etats-Unis"
+ },
+ "25814": {
+  "at": 1798878927653,
+  "jpAt": 1798878927653,
+  "genre": "Aventure - Action",
+  "country": "Etats-Unis",
+  "original": "The Mummy: Book of the Dead"
+ },
+ "25816": {
+  "at": 1798878926506,
+  "jpAt": 1798878926506,
+  "genre": "Animation",
+  "country": "Etats-Unis",
+  "original": "The Simpsons vs. The Future"
  }
 }
